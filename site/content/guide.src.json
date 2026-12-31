@@ -1,7 +1,7 @@
 {
   "hero": {
-    "zh": "从下载到导出，一页看完 Shazao 的全部功能。截图均来自实际界面。",
-    "en": "Everything Shazao can do, from download to export, on one page. Every screenshot is the real app."
+    "zh": "从下载到导出，一页看完 Shazao 的主要功能。按 v0.8.8 编写，截图均来自实际界面。",
+    "en": "Everything you need from download to export, on one page. Written for v0.8.8; every screenshot is the real app."
   },
   "sections": [
     {
@@ -13,8 +13,8 @@
       "blocks": [
         {
           "p": {
-            "zh": "Shazao 是一个 Windows 原生 Markdown 阅读与编辑器：单个 EXE，无需安装、无需账号，默认不联网，不基于 Electron，也不需要 WebView2。",
-            "en": "Shazao is a native Windows Markdown reader and editor: one EXE, no installer, no account, offline by default — no Electron and no WebView2."
+            "zh": "Shazao 是一个 Windows 原生 Markdown 阅读与编辑器：单个 EXE，无需安装、无需账号，默认不联网，不基于 Electron，界面也不是网页。",
+            "en": "Shazao is a native Windows Markdown reader and editor: one EXE, no installer, no account, offline by default. No Electron, and its interface is not a web page."
           }
         },
         {
@@ -24,16 +24,16 @@
               "en": "Install from the Microsoft Store (automatic updates), or download the EXE / win64 ZIP from GitHub Releases. Windows 10 / 11, 64-bit."
             },
             {
-              "zh": "运行 Shazao-markdown.exe。发布包里另有 UPX 压缩版 Shazao-markdown-UPX.exe，体积约四成、功能相同，启动约慢 0.1 秒；个别杀毒软件可能误报，推荐用原版。",
-              "en": "Run Shazao-markdown.exe. The package also has Shazao-markdown-UPX.exe — about 40% of the size, same features, ~0.1 s slower to start; some antivirus tools flag UPX, so the plain EXE is recommended."
+              "zh": "便携版直接运行 Shazao-markdown.exe，约 12.5 MB，只有这一个文件。",
+              "en": "For the portable edition, run Shazao-markdown.exe — about 12.5 MB, and that is the only file."
             },
             {
-              "zh": "按 Ctrl+O 打开文件，或用 文件 ▸ 打开文件夹…；也可以把 .md 文件或文件夹拖进窗口，或在命令行直接给出文件 / 文件夹路径。",
-              "en": "Press Ctrl+O, or File › Open folder…; you can also drag .md files or folders onto the window, or pass a file or folder on the command line."
+              "zh": "按 Ctrl+O 打开文件，Ctrl+Shift+E 打开文件夹；也可以把 .md 文件或文件夹拖进窗口，或在命令行直接给出路径。",
+              "en": "Press Ctrl+O to open a file or Ctrl+Shift+E to open a folder; you can also drag .md files or folders onto the window, or pass a path on the command line."
             },
             {
-              "zh": "直接在排版后的正文里修改，Ctrl+S 保存。想先熟悉一下？打开仓库里的 demo 文件夹，从「你好，沙枣」开始。",
-              "en": "Edit right in the rendered text and press Ctrl+S. To warm up, open the demo folder in the repository and start with “Hello, Shazao”."
+              "zh": "直接在排版后的正文里修改，停下来就自动保存；习惯自己按 Ctrl+S 的，可以在 设置 ▸ 文件与保存 改成手动保存。想先熟悉一下？打开仓库里的 demo 文件夹，从「你好，沙枣」开始。",
+              "en": "Edit right in the rendered text; it saves when you pause. If you would rather press Ctrl+S yourself, choose manual saving in Settings › Files and saving. To warm up, open the demo folder in the repository and start with “Hello, Shazao”."
             }
           ]
         },
@@ -50,10 +50,10 @@
       },
       "blocks": [
         {
-          "shot": "v0620-main.png",
+          "shot": "v088/main.webp",
           "caption": {
-            "zh": "Shazao 浅色：标签栏、文件与大纲侧栏、正文、状态栏",
-            "en": "Shazao Light: tabs, file and outline sidebar, document, status bar"
+            "zh": "Shazao 浅色：标签栏、大纲与文件侧栏、正文、状态栏",
+            "en": "Shazao Light: tabs, outline and file sidebar, document, status bar"
           }
         },
         {
@@ -64,18 +64,8 @@
                 "en": "≡ Main menu"
               },
               {
-                "zh": "文件、编辑、段落、插入、格式、视图、主题、帮助八组命令；F10 打开。",
-                "en": "Eight groups — File, Edit, Paragraph, Insert, Format, View, Theme, Help. F10 opens it."
-              }
-            ],
-            [
-              {
-                "zh": "程序图标",
-                "en": "App icon"
-              },
-              {
-                "zh": "在标题栏左上角的程序图标上按住即可拖动窗口——标签开满、标题栏没有空白可抓时也能移动。",
-                "en": "Press and hold the app icon at the top-left to drag the window — handy when tabs fill the title bar and there is no empty space left to grab."
+                "zh": "文件、编辑、段落、插入、格式、视图、主题、帮助八组命令；单按 Alt 或 F10 打开。按住它能拖动窗口，右键它是窗口菜单。",
+                "en": "Eight groups — File, Edit, Paragraph, Insert, Format, View, Theme, Help. Tap Alt or press F10 to open it. Hold it to drag the window; right-click it for the window menu."
               }
             ],
             [
@@ -84,8 +74,18 @@
                 "en": "˅ and tabs"
               },
               {
-                "zh": "˅ 列出并搜索全部标签；当前标签用主题的“当前行”颜色；+ 新建标签（Ctrl+N）。",
-                "en": "˅ lists and searches all tabs; the current tab uses the theme’s current-line color; + opens a new tab (Ctrl+N)."
+                "zh": "˅ 列出并搜索全部标签（Ctrl+Shift+A）；+ 新建标签（Ctrl+N），右键 + 可以新建纯文本、CSV 等；Ctrl+Shift+T 恢复刚关闭的标签。",
+                "en": "˅ lists and searches all tabs (Ctrl+Shift+A); + opens a new tab (Ctrl+N), and right-clicking + creates plain text, CSV and more; Ctrl+Shift+T reopens the tab you just closed."
+              }
+            ],
+            [
+              {
+                "zh": "分栏按钮",
+                "en": "Split button"
+              },
+              {
+                "zh": "点一下左右分栏，再点改为上下，再点关闭（Ctrl+Shift+\\）。",
+                "en": "One click splits side by side, the next stacks the panes, the third closes the split (Ctrl+Shift+\\)."
               }
             ],
             [
@@ -94,17 +94,17 @@
                 "en": "Sidebar"
               },
               {
-                "zh": "上方是文件夹 / 最近打开 / 收藏 / 标签，下方是大纲；底部按钮依次为：收起侧栏、文件夹、最近打开、收藏、标签。",
-                "en": "Folder, recent, favorites or tags on top, outline below. The bottom buttons: collapse, folder, recent, favorites, tags."
+                "zh": "上方是大纲，下方是文件夹 / 最近打开 / 收藏 / 标签；鼠标移到栏名那一行会出现搜索按钮。右键左下角的侧栏图标，可以在四种窗口布局里选。",
+                "en": "Outline on top; folder, recent, favorites or tags below. Move onto a pane’s title row for its search button. Right-click the sidebar icon at the bottom left to choose from four window layouts."
               }
             ],
             [
               {
-                "zh": "标签栏（正文上方）",
-                "en": "Tag bar (above text)"
+                "zh": "标签（正文上方）",
+                "en": "Tags (above the text)"
               },
               {
-                "zh": "显示 front matter 中的文档标签，“＋ 添加标签”从本文件夹已有的标签中选择或输入新标签。",
+                "zh": "显示 front matter 中的文档标签，「+ 添加标签」从本文件夹已有的标签中选择或输入新标签。",
                 "en": "Shows the document’s front matter tags; “+ Add tag” picks an existing tag from the folder or creates one."
               }
             ],
@@ -122,8 +122,28 @@
         },
         {
           "p": {
-            "zh": "没有打开文档时显示首页：最近打开的文件可直接打开；右键可打开所在文件夹、复制路径或从列表中移除，选中后按 Del 也能移除。",
-            "en": "With no document open you get the home page: open a recent file directly, or right-click to open its folder, copy its path or remove it (Del works too)."
+            "zh": "没有打开文档时显示起始页：新建、打开文件、打开文件夹，下面是最近文件和最近文件夹，按数字键直接打开；「高频操作」放哪几项可以自己选。",
+            "en": "With no document open you get the start page: new, open file, open folder, then recent files and folders — press a number to open one. You choose what goes in Quick Actions."
+          }
+        },
+        {
+          "shot": "v088/home.webp",
+          "caption": {
+            "zh": "起始页",
+            "en": "The start page"
+          }
+        },
+        {
+          "p": {
+            "zh": "记不住命令在哪里？按 Ctrl+Shift+P 打开命令面板，输入几个字，回车执行。",
+            "en": "Can’t remember where a command is? Press Ctrl+Shift+P, type a few letters and press Enter."
+          }
+        },
+        {
+          "shot": "v088/palette.webp",
+          "caption": {
+            "zh": "命令面板：输入「对比」",
+            "en": "The command palette, searching for “compare” (对比)"
           }
         }
       ]
@@ -149,18 +169,18 @@
                 "en": "Edit (WYSIWYG)"
               },
               {
-                "zh": "在排版好的内容里直接写：标题、列表、表格、图片、公式都就地编辑。",
-                "en": "Write in the rendered page: headings, lists, tables, images and math are edited in place."
+                "zh": "在排版好的内容里直接写：标题、列表、表格、图片、公式都就地编辑。光标走到加粗、链接等标记旁边时，上方用小字显示原来的标记。",
+                "en": "Write in the rendered page: headings, lists, tables, images and math are edited in place. Next to bold, links and the like, the original marks appear in small type above the caret."
               }
             ],
             [
               {
-                "zh": "编辑源码",
+                "zh": "源码",
                 "en": "Source"
               },
               {
-                "zh": "带行号的 Markdown 源码，适合精确控制；大文件也只处理改动的部分。",
-                "en": "Markdown with line numbers for exact control; even huge files only process what changed."
+                "zh": "带行号和语法高亮的 Markdown 原文，适合精确控制；支持列选择和多光标。",
+                "en": "The Markdown itself, with line numbers and highlighting, for exact control; column selection and multiple carets included."
               }
             ],
             [
@@ -169,23 +189,36 @@
                 "en": "Locked"
               },
               {
-                "zh": "Esc 锁定，只读防误改；F2 回到就地编辑。可设为打开文档后默认锁定。",
-                "en": "Esc locks the document read-only; F2 returns to editing. Documents can open locked by default."
+                "zh": "按 F2 锁定，只读防误改；再按 F2 回到编辑。可设为打开文档后默认锁定；想用 Esc 锁定，在快捷键设置里改。",
+                "en": "Press F2 to lock the document read-only, and F2 again to edit. Documents can open locked by default. To lock with Esc, change the key in Settings › Shortcuts."
               }
             ]
           ]
         },
         {
           "p": {
-            "zh": "在编辑视图和源码视图之间切换时，光标所在位置会短暂高亮一下，一眼就能找到刚才写到哪里。",
+            "zh": "在编辑和源码之间切换时，光标所在位置会短暂亮一下，一眼就能找到刚才写到哪里。",
             "en": "When you switch between the edit and source views, the caret position flashes briefly, so you can spot where you were writing at a glance."
           }
         },
         {
-          "shot": "v0620-source.png",
+          "shot": "v088/source.webp",
           "caption": {
-            "zh": "编辑源码：行号、Markdown 标记与状态栏的“退出”按钮",
-            "en": "Source view: line numbers, Markdown markup and the Exit button"
+            "zh": "源码视图：行号、标题底色与状态栏的「退出」按钮",
+            "en": "Source view: line numbers, tinted headings and the Exit button"
+          }
+        },
+        {
+          "p": {
+            "zh": "想同时看两边，就用分栏：每栏一组标签，两栏联动滚动，也可以左边排版、右边源码。按 F6 在两栏之间切换；把标签拖进正文，落在哪边就在哪边分栏。",
+            "en": "To see both at once, split the window: each pane has its own tabs and they scroll together — the rendered page on the left and its source on the right, for example. F6 moves between panes; drop a tab onto the page to split on that side."
+          }
+        },
+        {
+          "shot": "v088/split.webp",
+          "caption": {
+            "zh": "分栏：左边编辑，右边源码对照",
+            "en": "Split view: editing on the left, source on the right"
           }
         }
       ]
@@ -200,53 +233,54 @@
         {
           "list": [
             {
-              "zh": "段落：一至六级标题（Ctrl+Alt+1～6）、正文（Ctrl+Alt+0）、提升 / 降低标题级别（Ctrl+= / Ctrl+-）、引用（Ctrl+Shift+Q）、有序 / 无序 / 任务列表（Ctrl+Shift+[ / ] / X）、增加 / 减少缩进。",
-              "en": "Paragraph: headings 1–6 (Ctrl+Alt+1–6), body text (Ctrl+Alt+0), promote / demote heading (Ctrl+= / Ctrl+-), quote (Ctrl+Shift+Q), ordered / bulleted / task lists (Ctrl+Shift+[ / ] / X), indent and outdent."
+              "zh": "段落：一至六级标题 Ctrl+1～6、正文 Ctrl+0（Ctrl+Alt+数字同样可用）、提升 / 降低标题级别（Ctrl+= / Ctrl+-）、引用（Ctrl+Shift+Q）、有序 / 无序 / 任务列表（Ctrl+Shift+[ / ] / X）、增加 / 减少缩进。",
+              "en": "Paragraph: headings 1–6 with Ctrl+1–6, body text with Ctrl+0 (Ctrl+Alt+number works too), promote / demote heading (Ctrl+= / Ctrl+-), quote (Ctrl+Shift+Q), ordered / bulleted / task lists (Ctrl+Shift+[ / ] / X), indent and outdent."
             },
             {
-              "zh": "格式：加粗 Ctrl+B、斜体 Ctrl+I、下划线 Ctrl+U、删除线 Alt+Shift+S、高亮 Ctrl+Shift+H、行内代码 Ctrl+Shift+`、链接 Ctrl+K、清除格式 Ctrl+\\，以及“中英文之间加空格”。",
-              "en": "Format: bold Ctrl+B, italic Ctrl+I, underline Ctrl+U, strikethrough Alt+Shift+S, highlight Ctrl+Shift+H, inline code Ctrl+Shift+`, link Ctrl+K, clear formatting Ctrl+\\, plus “add spaces between CJK and Latin”."
+              "zh": "格式：加粗 Ctrl+B、斜体 Ctrl+I、下划线 Ctrl+U、删除线 Alt+Shift+S、高亮 Ctrl+Shift+H、行内代码 Ctrl+Shift+`、链接 Ctrl+K、清除格式 Ctrl+\\。不选文字时，直接作用在光标所在的词上。",
+              "en": "Format: bold Ctrl+B, italic Ctrl+I, underline Ctrl+U, strikethrough Alt+Shift+S, highlight Ctrl+Shift+H, inline code Ctrl+Shift+`, link Ctrl+K, clear formatting Ctrl+\\. With nothing selected they apply to the word at the caret."
             },
             {
-              "zh": "段落抓手 ⋮⋮：悬停或光标所在的块左侧出现抓手，按住拖动整块移动（列表项连同子项），撤销一次还原；单击抓手把光标移到块开头。",
-              "en": "Block handle ⋮⋮: hover a block (or put the caret in it) and drag the handle to move the whole block — list items bring their children. One undo restores it; clicking the handle jumps to the block start."
+              "zh": "选中文字后，上方出现格式工具栏：标题、字体、字号、颜色、批注都在里面。按钮可以自己摆，不想要可以关掉。",
+              "en": "Select text and a formatting toolbar appears above it, with headings, fonts, sizes, colors and comments. Arrange its buttons yourself, or turn it off."
             },
             {
-              "zh": "选中内容拖放：在选区上按住拖动，松开即移动过去，格式标记自动补全；按住 Ctrl 拖动为复制。",
-              "en": "Drag selected text to move it — hold Ctrl to copy instead; formatting marks are repaired automatically."
+              "zh": "在空段落输入 /，弹出插入菜单：标题、列表、表格、代码块、公式、图表、图片……",
+              "en": "Type / in an empty paragraph for the insert menu: headings, lists, tables, code, math, diagrams, images…"
             },
             {
-              "zh": "上移 / 下移块 Alt+↑ / Alt+↓；向上 / 向下复制块 Alt+Shift+↑ / Alt+Shift+↓（代码块中仍为列选择）。",
-              "en": "Move a block with Alt+↑ / Alt+↓; duplicate it up / down with Alt+Shift+↑ / ↓ (inside code blocks this stays column selection)."
+              "zh": "段落左侧的六点 ⋮⋮：点一下换成正文或标题，按住拖动整块移动（列表项连同子项），撤销一次还原。标题前的 H 标记同样可点可拖，旁边的三角折叠整节。",
+              "en": "The six dots ⋮⋮ beside a paragraph: click to change it to body text or a heading, drag to move the whole block (list items bring their children). One undo restores it. The H mark beside a heading works the same way, and the triangle folds the section."
             },
             {
-              "zh": "插入线：代码块、表格、引用、图片等块的上方和下方都能点击插入空行：无法放光标的位置显示“+ ────”，点“+”即可。",
-              "en": "Insertion line: above and below code blocks, tables, quotes and images you can click to insert an empty line — where the caret can’t go, a “+ ────” line appears; click +."
+              "zh": "上移 / 下移块 Alt+↑ / Alt+↓；向上 / 向下复制块 Alt+Shift+↑ / Alt+Shift+↓。选中的文字也可以直接拖走，按住 Ctrl 拖动为复制。",
+              "en": "Move a block with Alt+↑ / Alt+↓; duplicate it with Alt+Shift+↑ / ↓. Selected text can be dragged too — hold Ctrl to copy it."
             },
             {
-              "zh": "粘贴：从 Word、网页、Excel 复制的富文本尽量转换成 Markdown（标题、格式、链接、列表、表格、图片）；Ctrl+Shift+V 粘贴为纯文本。复制时可用 Ctrl+Shift+C 复制 Markdown 源码、Ctrl+Alt+C 复制为无格式文本。",
-              "en": "Paste: rich text from Word, browsers and Excel becomes Markdown (headings, formatting, links, lists, tables, images); Ctrl+Shift+V pastes plain text. Copy Markdown source with Ctrl+Shift+C, or plain text with Ctrl+Alt+C."
+              "zh": "在块的前后接着写：鼠标靠近表格、代码块、图片、引用的左右边缘时出现一条竖线，点一下，光标就到它前面或后面。",
+              "en": "Write before or after a block: near the left or right edge of a table, code block, image or quote a vertical line appears; click it to put the caret before or after the block."
             },
             {
-              "zh": "编辑 ▸ 复制 / 粘贴为… 提供更多格式；Ctrl+A 全选，Ctrl+Z / Ctrl+Y 撤销重做，可开启持久撤销（关闭后再打开仍能撤销）。",
-              "en": "Edit › Copy / Paste as… offers more formats; Ctrl+A selects all, Ctrl+Z / Ctrl+Y undo and redo, and persistent undo survives closing the file."
+              "zh": "多处一起改：Ctrl+D 逐个选中相同的文字，Ctrl+Shift+D 退回上一个，Ctrl+Shift+L 全部选中。Alt+K 给一个词做标记，Alt+N 跳到下一处。",
+              "en": "Edit several places at once: Ctrl+D adds the next match, Ctrl+Shift+D steps back, Ctrl+Shift+L selects them all. Alt+K marks a word and Alt+N jumps to the next one."
             },
             {
-              "zh": "颜色色块：正文、表格里的 #DDB46A 这类颜色值后面显示一个该颜色的小方块（代码块和链接里不显示，可在设置 ▸ 阅读关闭）。",
-              "en": "Color swatches: color values like #DDB46A in text and tables get a small swatch of that color (not in code blocks or links; can be turned off in Settings › Reading)."
+              "zh": "粘贴：从 Word、网页、Excel 复制的富文本尽量转换成 Markdown；Ctrl+Shift+V 粘贴为纯文本。Ctrl+Shift+C 复制 Markdown 源码，Ctrl+Alt+C 只复制文本；编辑 ▸ 复制 / 粘贴为… 里还有公众号格式等。",
+              "en": "Paste: rich text from Word, browsers and Excel becomes Markdown; Ctrl+Shift+V pastes plain text. Ctrl+Shift+C copies the Markdown source and Ctrl+Alt+C plain text; Edit › Copy / Paste as… has more, including a format for WeChat articles."
             },
             {
-              "zh": "HTML 颜色：<font color> 与 <span style=\"color\"> 显示颜色，深色主题里会自动提亮。",
-              "en": "HTML color: <font color> and <span style=\"color\"> render in color, brightened automatically in dark themes."
+              "zh": "中文排版：格式 ▸ 整理中文排版… 先列出中英文空格、全半角标点等可以改的地方，去掉不想改的，再一次改完。段首缩进两个字可以按 Tab，也可以设为自动。",
+              "en": "Chinese typography: Format › Tidy Chinese Typography… lists the spacing and punctuation it would fix; untick what you want to keep, then apply the rest at once. Paragraphs can have a two-character first-line indent."
             }
           ]
         },
         {
-          "shot": "v0620-table.png",
+          "shot": "care-insert-line.gif",
           "caption": {
-            "zh": "段落抓手 ⋮⋮ 与表格工具条",
-            "en": "Block handle ⋮⋮ and the table toolbar"
-          }
+            "zh": "靠近表格或代码块的边缘，点一下竖线就能接着写",
+            "en": "Click the line at the edge of a table or code block and keep writing"
+          },
+          "narrow": true
         }
       ]
     },
@@ -266,8 +300,8 @@
         {
           "list": [
             {
-              "zh": "图片…（Ctrl+Shift+I）、脚注、链接引用、水平分割线、日期和时间、序列。",
-              "en": "Image… (Ctrl+Shift+I), footnote, link reference, horizontal rule, date & time, sequence."
+              "zh": "图片…（Ctrl+Shift+I）、脚注、警告块、链接引用、水平分割线、日期和时间（Alt+Shift+D）、序列。",
+              "en": "Image… (Ctrl+Shift+I), footnote, alert, link reference, horizontal rule, date & time (Alt+Shift+D), sequence."
             },
             {
               "zh": "表格（Ctrl+T）、表格（从 CSV 文件）…、代码块（Ctrl+Shift+K）。",
@@ -288,7 +322,7 @@
           ]
         },
         {
-          "shot": "v0620-menu-insert.png",
+          "shot": "v088/menu-insert.webp",
           "caption": {
             "zh": "插入 ▸ 图表：空白图表与 8 个 Mermaid 模板",
             "en": "Insert › Diagram: blank diagram and eight Mermaid templates"
@@ -306,32 +340,53 @@
         {
           "list": [
             {
-              "zh": "点进表格出现工具条：表格菜单（插入、删除、移动行列，合并 / 拆分，按列排序，调整大小）、左 / 中 / 右对齐、适合页面 / 超出页面滚动、复制。",
-              "en": "Click into a table for its toolbar: the table menu (insert, delete and move rows / columns, merge / split, sort by column, resize), left / center / right alignment, fit-to-page or scroll, and copy."
+              "zh": "点进表格，行、列边上出现小方块：点它选中整行或整列，拖它移动，右键有插入、删除、对齐、排序等菜单。表格右上角的 ⋮ 里有适合页面、横向滚动等。",
+              "en": "Click into a table and small grips appear beside its rows and columns: click one to select, drag it to move, right-click for insert, delete, align and sort. The ⋮ at the top right has fit-to-page, horizontal scrolling and more."
+            },
+            {
+              "zh": "右下角有两个小「+」：点一下加一行或一列，拖动可以一次加多行、多列。",
+              "en": "Two small “+” buttons at the bottom right add a row or a column; drag one to add several at once."
+            },
+            {
+              "zh": "Tab 到下一格，Ctrl+Enter 在下方插入行，Ctrl+Shift+Enter 在上方插入行，Alt+Enter 格内换行。Shift+方向键选格，选中后直接输入就替换。",
+              "en": "Tab moves to the next cell, Ctrl+Enter inserts a row below, Ctrl+Shift+Enter above, and Alt+Enter breaks the line inside a cell. Shift+arrows selects cells; typing replaces them."
             },
             {
               "zh": "Shift+Space 选整行，Ctrl+Space 选整列，Ctrl+Shift+Space 选整个表格；Alt+Shift+M 合并、Alt+Shift+U 拆分单元格。",
               "en": "Shift+Space selects a row, Ctrl+Space a column, Ctrl+Shift+Space the whole table; Alt+Shift+M merges and Alt+Shift+U splits cells."
             },
             {
-              "zh": "按住列之间的边线即可拖动调整列宽，双击边线按内容自动适配；放得下时单元格不换行，放不下时只让最长的列换行。超出页面滚动的表格单列上限可设 40% / 60% / 80% / 不限，横向滚动条固定在窗口底部，Shift+滚轮横移。",
-              "en": "Drag the border between columns to resize them; double-click it to fit the content. Cells stay on one line when they fit; otherwise only the longest column wraps. For scrolling tables, cap a column at 40 / 60 / 80% or unlimited; the horizontal scrollbar sticks to the window bottom and Shift+wheel scrolls sideways."
+              "zh": "拖动列之间的边线调整列宽，双击边线按内容自动适配。超出页面的宽表格可以横向滚动，Shift+滚轮横移。",
+              "en": "Drag the border between columns to resize them; double-click it to fit the content. Tables wider than the page can scroll sideways with Shift+wheel."
             },
             {
-              "zh": "从 Excel 粘贴单元格超出表格时自动补足行列；表格字号、默认横向与竖向对齐可单独设置，导出与复制都跟随。",
-              "en": "Pasting more cells than fit extends the table automatically. Table font size and default horizontal / vertical alignment are configurable and carry into export and copy."
+              "zh": "从 Excel 粘贴的单元格超出表格时自动补足行列；表格字号、默认对齐可单独设置，导出与复制都跟随。",
+              "en": "Pasting more cells than fit extends the table automatically. Table font size and default alignment are configurable and carry into export and copy."
             },
             {
-              "zh": "工具条显示方式（设置 ▸ 阅读）：悬停时（默认）/ 始终 / 只在编辑时。也支持静态 HTML 表格。",
-              "en": "Toolbar display (Settings › Reading): on hover (default), always, or only while editing. Static HTML tables are supported too."
+              "zh": "HTML 表格也能直接编辑，包括合并单元格、图片、列表和嵌套表格，保存后仍是 HTML。",
+              "en": "HTML tables can be edited in place too, including merged cells, images, lists and nested tables, and stay HTML when saved."
             }
           ]
         },
         {
-          "shot": "v0620-code.png",
+          "shot": "v088/table.webp",
           "caption": {
-            "zh": "多列表格与 Python 语法高亮",
-            "en": "A multi-column table with Python highlighting"
+            "zh": "点进表格：行、列小方块与右上角的 ⋮",
+            "en": "Inside a table: row and column grips, and ⋮ at the top right"
+          }
+        },
+        {
+          "p": {
+            "zh": "CSV / TSV 文件打开就是对齐的列：标题行冻结在上面，可以按列排序、筛选、去重，插入、删除、移动列，也能复制成 Markdown 表格。",
+            "en": "CSV / TSV files open in aligned columns with the header frozen on top. Sort, filter and remove duplicates by column; insert, delete and move columns; or copy them as a Markdown table."
+          }
+        },
+        {
+          "shot": "v088/csv.webp",
+          "caption": {
+            "zh": "CSV：按列对齐",
+            "en": "CSV: aligned columns"
           }
         }
       ]
@@ -346,8 +401,8 @@
         {
           "list": [
             {
-              "zh": "代码块：语法高亮、语言标签、复制；可设长行自动换行、显示行号、Tab 插入空格及制表位宽度。Alt+拖动或 Alt+Shift+方向键做列选择。",
-              "en": "Code blocks: syntax highlighting, language tag and copy; optional wrapping, line numbers, Tab-as-spaces and tab width. Alt+drag or Alt+Shift+arrows for column selection."
+              "zh": "代码块：语法高亮、语言、自动换行、复制和 ⋮ 都在鼠标移上去时出现的标题行里；可显示行号，设 Tab 宽度。Alt+拖动或 Alt+Shift+方向键做列选择。",
+              "en": "Code blocks: highlighting, with language, wrapping, copy and ⋮ in a title row that appears under the pointer; optional line numbers and tab width. Alt+drag or Alt+Shift+arrows for column selection."
             },
             {
               "zh": "数学公式：$…$ 行内、$$…$$ 独立公式；也支持 \\( … \\) 与 \\[ … \\] 写法。",
@@ -366,27 +421,38 @@
               "en": "Formulas nested thousands deep no longer crash — they stop at a safe depth with a message; a document with 1,000,000 formulas (45 MB) opens in 0.67 s and scrolls at under 3 ms per frame."
             },
             {
-              "zh": "Mermaid：流程图、时序图、状态图、类图、ER 图、甘特图、饼图、思维导图、Git 图、C4、时间线、象限图、XY 图等直接显示；双击图表查看细节。",
-              "en": "Mermaid: flowchart, sequence, state, class, ER, Gantt, pie, mindmap, Git graph, C4, timeline, quadrant, XY and more render inline; double-click to inspect."
+              "zh": "Mermaid：流程图、时序图、状态图、类图、ER 图、甘特图、饼图、思维导图、Git 图、C4、时间线、象限图、XY 图等直接显示；公式、图表都可以双击放大。",
+              "en": "Mermaid: flowchart, sequence, state, class, ER, Gantt, pie, mindmap, Git graph, C4, timeline, quadrant, XY and more render inline; double-click a diagram or formula to enlarge it."
             },
             {
-              "zh": "图中文字可拖选复制；右键“复制图中文字”一次复制全部。",
-              "en": "Select and copy text inside diagrams; right-click › Copy diagram text copies all of it."
+              "zh": "单击公式或图表，下面显示一行源码，点它就在下方展开修改，改的时候图跟着变；也可以直接在图上改字。图中文字可拖选复制，右键「复制图中文字」一次复制全部。",
+              "en": "Click a formula or diagram to see one line of its source below; click that to edit it with the picture updating as you type, or change the words right on the picture. Text inside diagrams can be selected and copied; right-click › Copy diagram text copies all of it."
+            },
+            {
+              "zh": "代码和文本文件（.py、.c、.json、.log、.txt……）直接打开：高亮、折叠、函数大纲、书签、列标尺；Alt+Shift+F 格式化 JSON / XML；日志会跟着新内容滚动，按级别着色。",
+              "en": "Code and text files (.py, .c, .json, .log, .txt…) open directly, with highlighting, folding, a function outline, bookmarks and column rulers. Alt+Shift+F formats JSON / XML; logs follow new lines and color their levels."
             }
           ]
         },
         {
-          "shot": "v0620-diagram.png",
+          "shot": "v088/diagram.webp",
           "caption": {
-            "zh": "Mermaid 流程图、行内与独立公式、Note 提示块",
-            "en": "Mermaid flowchart, inline and display math, a Note callout"
+            "zh": "Mermaid 流程图、行内与独立公式、提示块",
+            "en": "Mermaid flowchart, inline and display math, a callout"
           }
         },
         {
-          "shot": "v0620-gallery.png",
+          "shot": "v088/gallery.webp",
           "caption": {
             "zh": "图表画廊：时序图与思维导图",
             "en": "Diagram gallery: sequence diagram and mindmap"
+          }
+        },
+        {
+          "shot": "v088/code.webp",
+          "caption": {
+            "zh": "多列表格与 Python 语法高亮",
+            "en": "A multi-column table with Python highlighting"
           }
         }
       ]
@@ -394,27 +460,31 @@
     {
       "id": "images",
       "title": {
-        "zh": "图片",
-        "en": "Images"
+        "zh": "图片与视频",
+        "en": "Images & video"
       },
       "blocks": [
         {
           "list": [
             {
-              "zh": "粘贴截图或拖入图片即插入；截图保存为 image-日期.png。文档文件夹以外的图片可复制到图片目录；相同内容的图片只保存一份。",
-              "en": "Paste a screenshot or drop an image to insert it; screenshots are saved as image-<date>.png. Images outside the document folder can be copied in, and identical images are stored once."
+              "zh": "粘贴截图或拖入图片即插入；截图保存为 image-日期-时间.png。文档文件夹以外的图片可复制到图片目录；相同内容的图片只保存一份。",
+              "en": "Paste a screenshot or drop an image to insert it; screenshots are saved as image-date-time.png. Images outside the document folder can be copied in, and identical images are stored once."
             },
             {
-              "zh": "图片目录可选 images/<文档名>/ 等预设，或用 ${filename}、${date}、${year}、${month}、${day} 自定义；写入相对路径。",
-              "en": "Choose an image folder such as images/<document>/ or build your own with ${filename}, ${date}, ${year}, ${month}, ${day}; paths are written relative."
+              "zh": "图片目录可选 images/<文档名>/ 等预设，或用 ${filename}、${date}、${year}、${month}、${day} 自定义，也可以是绝对路径。",
+              "en": "Choose an image folder such as images/<document>/ or build your own with ${filename}, ${date}, ${year}, ${month}, ${day}; an absolute path works too."
             },
             {
-              "zh": "单击图片显示源码条，可就地编辑源码、按大小 / 像素 / 百分比缩放；右键“替换图片 ▸ 从剪贴板 / 从文件…”。",
-              "en": "Click an image to show its source bar: edit the source, resize by size, pixels or percent; right-click › Replace image › From clipboard / From file…."
+              "zh": "单击图片，下面显示一行源码，点它就地修改；拖右下角缩放，右键可以按百分比缩放、压缩、替换。",
+              "en": "Click an image to see one line of its source, and click that to edit it. Drag the corner to resize; right-click to scale by percent, compress or replace it."
             },
             {
-              "zh": "支持 Base64 内嵌图片；删除图片时按引用计数，最后一处引用删除后才移到回收站。文件 ▸ 文档中的图片 列出全部图片。",
-              "en": "Base64 images are supported. Deleted images move to the Recycle Bin only when their last reference is gone. File › Images in document lists them all."
+              "zh": "支持 Base64 内嵌图片，也能和本地图片互转；删除图片时按引用计数，最后一处引用删除后才移到回收站。文件 ▸ 文档中的图片 列出全部图片。",
+              "en": "Base64 images are supported and convert to and from local files. Deleted images move to the Recycle Bin only when their last reference is gone. File › Images in document lists them all."
+            },
+            {
+              "zh": "视频和音频显示成卡片，视频带封面，双击就在文档里播放。",
+              "en": "Video and audio appear as cards; a video shows a cover picture and plays inside the document when you double-click it."
             },
             {
               "zh": "网络图片可关闭加载，或启用磁盘缓存。",
@@ -423,10 +493,10 @@
           ]
         },
         {
-          "shot": "v0620-settings-image.png",
+          "shot": "v088/settings-image.webp",
           "caption": {
-            "zh": "设置 ▸ 图片",
-            "en": "Settings › Images"
+            "zh": "设置 ▸ 图片与视频",
+            "en": "Settings › Images & video"
           },
           "narrow": true
         }
@@ -442,47 +512,51 @@
         {
           "list": [
             {
-              "zh": "文件：新建、打开、打开文件夹、快速打开（Ctrl+P）、最近打开、选择编码重新打开、保存 / 另存为（Ctrl+Shift+S）/ 保存全部、重命名、移动到…、属性、打开所在文件夹（Alt+Shift+R）、删除、导入、外部编辑（F4）。",
-              "en": "File: new, open, open folder, quick open (Ctrl+P), recent, reopen with encoding, save / save as (Ctrl+Shift+S) / save all, rename, move to…, properties, open containing folder (Alt+Shift+R), delete, import, external editor (F4)."
+              "zh": "文件：新建、新建纯文本（Ctrl+Shift+N）、打开、打开文件夹（Ctrl+Shift+E）、快速打开（Ctrl+P）、最近打开（Ctrl+R）、选择编码重新打开、保存 / 另存为（Ctrl+Shift+S）/ 保存全部、重命名、移动到…、创建副本、属性、打开所在文件夹（Alt+Shift+R）、外部编辑（F4）。",
+              "en": "File: new, new plain text (Ctrl+Shift+N), open, open folder (Ctrl+Shift+E), quick open (Ctrl+P), recent (Ctrl+R), reopen with encoding, save / save as (Ctrl+Shift+S) / save all, rename, move to…, duplicate, properties, open containing folder (Alt+Shift+R), external editor (F4)."
             },
             {
-              "zh": "在文件树里把文件拖到文件夹上，或右键“移动到…”：文档里的图片路径和其他文档指向它的链接一起更新。",
-              "en": "Drag a file onto a folder in the tree, or right-click › Move to…: image paths inside it and links to it from other documents are updated."
+              "zh": "在文件树里把文件拖到文件夹上，或右键「移动到…」：文档里的图片路径和其他文档指向它的链接一起更新。F2 改名，Delete 删到回收站。",
+              "en": "Drag a file onto a folder in the tree, or right-click › Move to…: image paths inside it and links to it from other documents are updated. F2 renames, Delete moves to the Recycle Bin."
             },
             {
-              "zh": "最近打开按今天 / 昨天 / 最近 7 天 / 更早分组；常用文件加入收藏。复制文件路径 Alt+Shift+C。",
-              "en": "Recent files are grouped by today, yesterday, last 7 days and earlier; keep favorites. Copy the file path with Alt+Shift+C."
+              "zh": "最近打开按日期分组，文件夹和文件都列出来；常用的加入收藏。复制文件路径 Alt+Shift+C。",
+              "en": "Recent items are grouped by date, folders and files alike; keep favorites. Copy the file path with Alt+Shift+C."
             },
             {
-              "zh": "Chrome 式标签：放不下时一起变窄，再放不下时出现 ◂ ▸ 箭头（滚轮也可）；标签可搜索、固定、拖动排序；Ctrl+Tab / Ctrl+Shift+Tab 切换。",
-              "en": "Chrome-style tabs shrink together, then show ◂ ▸ arrows (or use the wheel). Search, pin and reorder tabs; Ctrl+Tab / Ctrl+Shift+Tab to switch."
+              "zh": "标签放不下时一起变窄，再放不下时出现箭头；标签可搜索、固定、拖动排序；Ctrl+Tab / Ctrl+Shift+Tab 切换。同名文件的标签带上文件夹名。",
+              "en": "Tabs shrink together, then show arrows. Search, pin and reorder them; Ctrl+Tab / Ctrl+Shift+Tab to switch. Files with the same name show their folder."
             },
             {
               "zh": "把标签拖出标签栏开新窗口；拖到另一个 Shazao 窗口即合并，未保存的输入、撤销步骤、光标一起带走。",
               "en": "Drag a tab out for a new window, or onto another Shazao window to merge — unsaved typing, undo steps and the caret come along."
             },
             {
-              "zh": "可选：Ctrl+N 新建标签页或新窗口、关闭最后一个标签时关闭窗口、只运行一个 Shazao、启动时恢复上次的文件与文件夹。",
-              "en": "Options: Ctrl+N opens a tab or a window, closing the last tab closes the window, run a single instance, restore last session on start."
+              "zh": "0.8.8 在 HTML 文件或它的标签上右键，可以「在浏览器中打开」。",
+              "en": "0.8.8 Right-click an HTML file or its tab to open it in the browser."
             },
             {
-              "zh": "系统托盘：用全局快捷键隐藏时只留托盘图标；关闭窗口时隐藏到托盘（设置 ▸ 编辑，默认关闭）。显示 / 隐藏 Shazao 的全局快捷键在 设置 ▸ 快捷键 设置。",
-              "en": "System tray: hide to the tray icon with the global hotkey, or when closing the window (Settings › Editing, off by default). Set the show / hide global hotkey in Settings › Shortcuts."
+              "zh": "可选：Ctrl+N 新建标签页或新窗口、关闭最后一个标签时关闭窗口、只运行一个 Shazao、启动时恢复上次的标签页、关闭窗口时隐藏到托盘。显示 / 隐藏 Shazao 的全局快捷键在 设置 ▸ 快捷键 设置。",
+              "en": "Options: Ctrl+N opens a tab or a window, closing the last tab closes the window, run a single instance, restore the last tabs on start, hide to the tray when closing. Set the global show / hide key in Settings › Shortcuts."
+            },
+            {
+              "zh": "命令行：一次打开多个文件，文件:行 跳到指定行，--wait 等文件关闭后才返回，可用作 Git 的编辑器；-h 查看全部参数。",
+              "en": "Command line: open several files at once, file:line jumps to a line, and --wait returns when the file is closed, so Shazao can be Git’s editor; -h lists every option."
             }
           ]
         },
         {
-          "shot": "v0620-tabs.png",
+          "shot": "v088/tabs.webp",
           "caption": {
-            "zh": "Chrome 式标签：6 个标签一起变窄；README 中的链接悬停即可预览",
-            "en": "Chrome-style tabs shrinking together; hover links in the README to preview"
+            "zh": "标签一起变窄；README 中的链接悬停即可预览",
+            "en": "Tabs shrinking together; hover links in the README to preview"
           }
         },
         {
-          "shot": "v0620-settings-edit.png",
+          "shot": "v088/settings-files.webp",
           "caption": {
-            "zh": "设置 ▸ 编辑：打开文档、标签页、启动与托盘",
-            "en": "Settings › Editing: opening, tabs, startup and tray"
+            "zh": "设置 ▸ 文件与保存",
+            "en": "Settings › Files and saving"
           },
           "narrow": true
         }
@@ -498,48 +572,56 @@
         {
           "list": [
             {
-              "zh": "大纲：显示在左侧（与文件上下排列）、右侧单独一栏，或与文件切换显示；可设宽度、字号、行间距；标题较多时自动折叠。F8 或 Ctrl+Shift+1 开合，12 万个标题也能 0.6 秒内可用。",
-              "en": "Outline: left (stacked with files), its own right column, or toggled with files; width, font size and spacing are adjustable, and long outlines fold automatically. F8 or Ctrl+Shift+1 toggles it — even 120,000 headings are ready in 0.6 s."
+              "zh": "大纲：和文件上下排列、放在右侧单独一栏，或与文件切换显示；可设宽度、字号、行间距；标题较多时自动折叠。F8 开合侧栏，12 万个标题也能很快可用。",
+              "en": "Outline: stacked with files, in its own right column, or toggled with files; width, font size and spacing are adjustable, and long outlines fold automatically. F8 toggles the sidebar — even 120,000 headings are ready quickly."
             },
             {
-              "zh": "大纲自动跟随：滚动或移动光标时，大纲自动展开到当前标题并高亮。正文标题可折叠；每份文件记住阅读位置；后退 / 前进 Alt+← / Alt+→。",
-              "en": "The outline follows you: as you scroll or move the caret it expands to the current heading and highlights it. Headings fold in the text; every file remembers where you were; Alt+← / Alt+→ go back and forward."
+              "zh": "大纲自动跟随：滚动或移动光标时，大纲展开到当前标题并高亮。每份文件记住阅读位置；后退 / 前进 Alt+← / Alt+→，鼠标侧键也行。",
+              "en": "The outline follows you: as you scroll or move the caret it expands to the current heading and highlights it. Every file remembers where you were; go back and forward with Alt+← / Alt+→ or the mouse’s side buttons."
             },
             {
-              "zh": "文档标签：front matter 中 tags: [a, b] 显示在正文上方；侧栏“标签”面板列出文件夹中全部标签及对应文档。",
-              "en": "Tags: tags: [a, b] in front matter appear above the text; the Tags panel lists every tag in the folder and its documents."
+              "zh": "文档标签：front matter 中 tags: [a, b] 显示在正文上方；侧栏「标签」列出文件夹中全部标签及对应文档。",
+              "en": "Tags: tags: [a, b] in front matter appear above the text; the Tags pane lists every tag in the folder and its documents."
             },
             {
               "zh": "链接卡片：悬停预览网页、图片、文件夹、标题或邮件；文本与 Markdown 文件显示开头 14 行，可滚动、选择和复制，点一下固定。",
               "en": "Link cards preview web pages, images, folders, headings and email; text and Markdown files show their first 14 lines, scrollable, selectable and pinnable."
             },
             {
-              "zh": "Wiki 链接，视图 ▸ 引用此文档的 Wiki 笔记…；文件 ▸ 检查链接… 找出失效链接；es: 等自定义协议交给系统打开。",
-              "en": "Wiki links, View › Wiki notes referencing this document…, and File › Check links… for broken links; custom protocols like es: open through Windows."
+              "zh": "Wiki 链接：打 [[ 就列出文件夹里的文档，[[文档# 列出它的标题；侧栏能看到「谁链接到这篇」。Obsidian 的提示块、![[图片.png|300]]、![[笔记]] 也认得。",
+              "en": "Wiki links: type [[ to list the folder’s documents and [[document# to list its headings; the sidebar can show what links here. Obsidian callouts, ![[image.png|300]] and ![[note]] are understood too."
             },
             {
-              "zh": "新的查找窗口：查找 Ctrl+F、替换 Ctrl+H，区分大小写 / 全字匹配 / 正则 / 仅在选区为方形图标（Alt+C / W / R / L），拖动空白处移动；选中较长内容时自动只在选区内查找。在文件夹中搜索 Ctrl+Shift+F。",
-              "en": "New find window: find (Ctrl+F) and replace (Ctrl+H) with square toggles for match case, whole word, regex and in-selection (Alt+C / W / R / L); drag its empty area to move it; a long selection limits the search to it. Search the folder with Ctrl+Shift+F."
+              "zh": "文件 ▸ 检查链接… 找出失效链接；格式 ▸ 检查文档… 还会列出跳级的标题、没有结束的代码块等，点一条跳过去。",
+              "en": "File › Check Links… finds broken links; Format › Check Document… also lists skipped heading levels, unclosed code blocks and more — click one to go there."
             },
             {
-              "zh": "大文件：1 GB 约 2 秒显示正文，编辑、撤销、保存都只处理改动部分，64 MB 以上在后台保存。",
-              "en": "Huge files: 1 GB shows text in about 2 s; edits, undo and save touch only what changed, and files over 64 MB save in the background."
+              "zh": "查找 Ctrl+F、替换 Ctrl+H：区分大小写、全字匹配、正则、仅在选区；漏斗「筛选」只显示有匹配的行。Ctrl+G 跳到行。",
+              "en": "Find (Ctrl+F) and replace (Ctrl+H): match case, whole word, regex, in selection; the funnel shows only the matching lines. Ctrl+G goes to a line."
+            },
+            {
+              "zh": "在文件夹中搜索 Ctrl+Shift+F；在文件夹中替换会先预览每一处，勾掉不要的再写入，还能整个退回。",
+              "en": "Search the folder with Ctrl+Shift+F. Replacing in a folder previews every change first; untick the ones you don’t want, and the whole run can be reverted."
+            },
+            {
+              "zh": "大文件：1 GB 约 1 秒显示正文，编辑、撤销、保存都只处理改动部分，64 MB 以上在后台保存。",
+              "en": "Huge files: 1 GB shows its text in about a second; edits, undo and save touch only what changed, and files over 64 MB save in the background."
             }
           ]
         },
         {
-          "shot": "v0620-findbar.png",
+          "shot": "v088/findbar.webp",
           "caption": {
-            "zh": "查找：区分大小写、全字、正则与仅在选区",
-            "en": "Find: match case, whole word, regex and in-selection"
+            "zh": "查找：区分大小写、全字、正则、仅在选区与筛选",
+            "en": "Find: match case, whole word, regex, in selection and filter"
           },
           "narrow": true
         },
         {
-          "shot": "v0620-settings-outline.png",
+          "shot": "v088/settings-outline.webp",
           "caption": {
-            "zh": "设置 ▸ 大纲：位置、尺寸与自动折叠",
-            "en": "Settings › Outline: position, size and auto-folding"
+            "zh": "设置 ▸ 侧边栏与大纲",
+            "en": "Settings › Sidebar & outline"
           },
           "narrow": true
         }
@@ -554,12 +636,20 @@
       "blocks": [
         {
           "p": {
-            "zh": "主题 菜单或 设置 ▸ 外观：跟随系统 / 浅色 / 深色，浅色与深色各选一套配色；点选配色立即预览整个窗口，「取消」恢复原样，也可以自定义颜色。",
-            "en": "Theme menu or Settings › Appearance: follow system, light or dark, with one color scheme for each. Clicking a scheme previews the whole window, Cancel restores it, and colors can be customised."
+            "zh": "主题 菜单或 设置 ▸ 外观：跟随系统 / 浅色 / 深色，浅色与深色各选一套配色，共 17 套；点选配色立即预览整个窗口，「取消」恢复原样，也可以自定义颜色。",
+            "en": "Theme menu or Settings › Appearance: follow system, light or dark, with one of 17 color schemes for each. Clicking a scheme previews the whole window, Cancel restores it, and colors can be customized."
           }
         },
         {
-          "shot": "v0620-settings-dark.png",
+          "shot": "v088/themes-light.webp",
+          "caption": {
+            "zh": "浅色配色：Shazao 浅色、One Light、Tokyo Night Day、Solarized Light、GitHub Light、Catppuccin Latte 等",
+            "en": "Light schemes: Shazao Light, One Light, Tokyo Night Day, Solarized Light, GitHub Light, Catppuccin Latte and more"
+          },
+          "narrow": true
+        },
+        {
+          "shot": "v088/themes-dark.webp",
           "caption": {
             "zh": "深色配色：Shazao 深色、Dracula、One Dark、Tokyo Night、Tokyo Night Storm、Nord 等",
             "en": "Dark schemes: Shazao Dark, Dracula, One Dark, Tokyo Night, Tokyo Night Storm, Nord and more"
@@ -569,36 +659,126 @@
         {
           "list": [
             {
-              "zh": "浅色配色：Shazao 浅色、One Light、Tokyo Night Day、Solarized Light、GitHub Light、Catppuccin Latte 等。",
-              "en": "Light schemes: Shazao Light, One Light, Tokyo Night Day, Solarized Light, GitHub Light, Catppuccin Latte and more."
+              "zh": "界面语言：跟随系统 / 简体中文 / 繁體中文 / English；语言包是 .lang 文件，可以自己添加。",
+              "en": "Interface language: follow system, Simplified Chinese, Traditional Chinese or English; language packs are .lang files, so you can add your own."
             },
             {
-              "zh": "界面语言：跟随系统 / 简体中文 / 繁體中文 / English；语言包是 languages 目录下的 .lang 文件，可以自己添加。",
-              "en": "Interface language: follow system, Simplified Chinese, Traditional Chinese or English; language packs are .lang files in the languages folder — add your own."
+              "zh": "字体与版面：正文、西文、标题、加粗、代码分别设字体；字号、行距、标题对齐、正文宽度与位置都能调；可以让每段段首自动缩进两个字。",
+              "en": "Fonts & layout: separate fonts for body, Latin letters, headings, bold and code; size, line spacing, heading alignment, text width and position are adjustable; paragraphs can start with a two-character indent."
             },
             {
-              "zh": "字体与版面：正文与代码字体、字号、表格字号、视觉行距、正文宽度（可随窗口宽度）与位置（居中 / 靠左 / 靠右）。中西文之间自动显示细小空隙（源码不变）。",
-              "en": "Fonts & layout: body and code fonts, sizes, table size, line spacing, text width (up to the window) and position (center, left, right). A thin gap is shown between CJK and Latin text without changing the source."
+              "zh": "视图：专注模式 F9、打字机模式 Shift+F9、全屏 F11、自动换行 Alt+Z、拼写检查（可选语言，F7 / Shift+F7 跳到下一个 / 上一个错误）、当前文件夹独立外观。",
+              "en": "View: focus mode F9, typewriter mode Shift+F9, full screen F11, word wrap Alt+Z, spell check (choose the language; F7 / Shift+F7 next / previous error), and per-folder appearance."
             },
             {
-              "zh": "视图：专注模式 F9、打字机模式 Shift+F9、全屏 F11、拼写检查（F7 / Shift+F7 跳到下一个 / 上一个错误）、当前文件夹独立外观。",
-              "en": "View: focus mode F9, typewriter mode Shift+F9, full screen F11, spell check (F7 / Shift+F7 next / previous error), and per-folder appearance."
+              "zh": "阅读：记住阅读位置、文件被外部修改后自动刷新、保留单换行；滚动平滑，细滚动条悬停加宽。",
+              "en": "Reading: remember position, auto-reload when a file changes outside, keep single line breaks; smooth scrolling and thin scrollbars that widen on hover."
             },
             {
-              "zh": "阅读：记住阅读位置、文件被外部修改后自动刷新、保留单换行；细滚动条悬停加宽，Shift+单击空白处直接跳到该位置。",
-              "en": "Reading: remember position, auto-reload when a file changes outside, keep single line breaks; thin scrollbars widen on hover and Shift+click jumps to a spot."
-            },
-            {
-              "zh": "设置窗口左上角可以搜索选项（三种语言与常用别名）；只有点「确定」才保存。",
-              "en": "Search any option from the top-left of Settings, in all three languages; nothing is saved until you press OK."
+              "zh": "设置窗口左上角可以搜索选项；只有点「确定」才保存。",
+              "en": "Search any option from the top-left of Settings; nothing is saved until you press OK."
             }
           ]
         },
         {
-          "shot": "v0620-dark-code.png",
+          "shot": "v088/dark-code.webp",
           "caption": {
             "zh": "Shazao 深色：表格与代码",
             "en": "Shazao Dark: tables and code"
+          }
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "title": {
+        "zh": "对比与合并",
+        "en": "Compare & merge"
+      },
+      "blocks": [
+        {
+          "p": {
+            "zh": "按 Alt+D 打开对比窗口，拖进两个文件或两个文件夹就开始比；也可以在标签、侧栏、起始页的文件上右键选。",
+            "en": "Press Alt+D for the compare window and drop in two files or two folders, or right-click files on tabs, in the sidebar or on the start page."
+          }
+        },
+        {
+          "list": [
+            {
+              "zh": "对比文件：两边对齐，标出改过的字，↑ ↓ 跳到上一处、下一处。可以直接打字修改，Alt+→ / Alt+← 把这一处复制到另一边；空格、大小写、空行等可以忽略。",
+              "en": "Files: both sides line up with changed words marked; ↑ ↓ go to the previous or next difference. Type to edit, or press Alt+→ / Alt+← to copy a difference across; spaces, case, blank lines and more can be ignored."
+            },
+            {
+              "zh": "还能和剪贴板、磁盘上的内容、历史版本比；二进制文件按十六进制比。",
+              "en": "You can also compare with the clipboard, the copy on disk or a saved version; binary files are compared in hex."
+            },
+            {
+              "zh": "对比文件夹：列出相同、不同和只在一边的文件，选中的可以复制到另一边。",
+              "en": "Folders: see which files are the same, different or only on one side, and copy the ones you select across."
+            },
+            {
+              "zh": "三方合并：文件里有 Git 冲突标记时，编辑 ▸ 处理合并冲突… 分三栏逐处选左边、右边、两边都要，或者自己写。",
+              "en": "Three-way merge: when a file has Git conflict markers, Edit › Resolve Merge Conflicts… shows three columns; take the left, the right or both, or write your own."
+            }
+          ]
+        },
+        {
+          "shot": "v088/compare.webp",
+          "caption": {
+            "zh": "对比文件：改过的字标出来，直接就能改",
+            "en": "Comparing files: changed words are marked, and both sides can be edited"
+          }
+        },
+        {
+          "shot": "v088/compare-folders.webp",
+          "caption": {
+            "zh": "对比文件夹",
+            "en": "Comparing folders"
+          }
+        },
+        {
+          "shot": "v088/merge.webp",
+          "caption": {
+            "zh": "三方合并：左边、合并结果、右边",
+            "en": "Three-way merge: left, result, right"
+          }
+        }
+      ]
+    },
+    {
+      "id": "flash",
+      "title": {
+        "zh": "闪念",
+        "en": "Quick notes"
+      },
+      "blocks": [
+        {
+          "p": {
+            "zh": "随手记一句话。默认关闭，在 设置 ▸ 闪念 中打开后，在任何程序里按 Ctrl+Alt+空格 都能弹出输入框，Ctrl+Enter 记下，Esc 收起，没写完的会留着。",
+            "en": "Jot down a thought. Off by default; turn it on in Settings › Quick Notes, then press Ctrl+Alt+Space in any program to bring up the box. Ctrl+Enter saves, Esc puts it away and keeps what you haven’t finished."
+          }
+        },
+        {
+          "list": [
+            {
+              "zh": "每天存成一个 Markdown 文件，放在你选的文件夹里，不用沙枣也能打开。",
+              "en": "Each day is a Markdown file in a folder you choose, readable without Shazao."
+            },
+            {
+              "zh": "闪念列表里可以按标签、日期筛选，搜索、置顶、勾选任务，双击就地修改；删掉的在回收站里能找回来。",
+              "en": "In the list you can filter by tag or date, search, pin, tick tasks, and double-click to edit; deleted notes can be restored from its trash."
+            },
+            {
+              "zh": "支持图片、列表和任务；输入 # 提示已有的标签。",
+              "en": "Pictures, lists and tasks work, and typing # suggests your existing tags."
+            }
+          ]
+        },
+        {
+          "shot": "v088/flash.webp",
+          "caption": {
+            "zh": "闪念列表",
+            "en": "The list of quick notes"
           }
         }
       ]
@@ -613,16 +793,16 @@
         {
           "list": [
             {
-              "zh": "文件 ▸ 导出：HTML 网页、HTML 网页（单个文件）、PDF 文档、Word 文档、EPUB 电子书、压缩包（文档与图片）、Markdown（单个文件，图片内嵌）。",
-              "en": "File › Export: HTML, single-file HTML, PDF, Word, EPUB, a ZIP of document plus images, and single-file Markdown with images embedded."
+              "zh": "文件 ▸ 导出：HTML 网页、HTML 网页（单个文件）、PDF 文档、长图（PNG）、Word 文档、EPUB 电子书、压缩包（文档与图片）、Markdown（单个文件，图片内嵌）。",
+              "en": "File › Export: HTML, single-file HTML, PDF, long picture (PNG), Word, EPUB, a ZIP of document plus images, and single-file Markdown with images embedded."
             },
             {
               "zh": "选择 CSS 导出模板，按模板批量导出 HTML / PDF。",
               "en": "Pick a CSS template and batch-export HTML / PDF with it."
             },
             {
-              "zh": "PDF 带书签（需 Edge / Chrome 123 及以上），长代码块与长表格跨页接排。",
-              "en": "PDFs include bookmarks (Edge / Chrome 123+), and long code blocks and tables continue across pages."
+              "zh": "PDF 带书签（需要 Edge、Chrome、Brave 或 Vivaldi），长代码块与长表格跨页接排，也认 HTML 分页标记。",
+              "en": "PDFs include bookmarks (Edge, Chrome, Brave or Vivaldi required); long code blocks and tables continue across pages, and HTML page breaks are respected."
             },
             {
               "zh": "打印 Alt+Shift+P；导入… 把其他格式转成 Markdown。",
@@ -635,7 +815,7 @@
           ]
         },
         {
-          "shot": "v0620-menu-export.png",
+          "shot": "v088/menu-export.webp",
           "caption": {
             "zh": "文件 ▸ 导出",
             "en": "File › Export"
@@ -653,28 +833,32 @@
         {
           "list": [
             {
-              "zh": "历史、草稿、恢复副本、图片缓存、持久撤销和阅读状态默认保存在 %LOCALAPPDATA%\\Shazao；在 设置 ▸ 数据与存储 管理，帮助 ▸ 打开数据文件夹 直接打开。",
-              "en": "History, drafts, recovery copies, image cache, persistent undo and reading state live in %LOCALAPPDATA%\\Shazao; manage them in Settings › Data & storage, or open them via Help › Open data folder."
+              "zh": "历史、草稿、恢复副本、图片缓存、持久撤销和阅读状态默认保存在 %LOCALAPPDATA%\\Shazao；在 设置 ▸ 文件与保存 管理，帮助 ▸ 打开数据文件夹 直接打开。",
+              "en": "History, drafts, recovery copies, image cache, persistent undo and reading state live in %LOCALAPPDATA%\\Shazao; manage them in Settings › Files and saving, or open them via Help › Open data folder."
             },
             {
               "zh": "便携模式：在 EXE 旁边新建 Shazao-data 文件夹，所有数据都保存在里面，适合放进 U 盘。",
               "en": "Portable mode: create a Shazao-data folder next to the EXE and everything is stored there — ready for a USB stick."
             },
             {
-              "zh": "只有获取网络图片和检查更新时才会联网。帮助 ▸ 检查更新… 下载后按 SHA256SUMS 校验；也可设为每周检查一次（默认关闭）。",
-              "en": "Shazao only goes online for web images and update checks. Help › Check for updates… verifies downloads against SHA256SUMS; weekly checks are optional (off by default)."
+              "zh": "只有获取网络图片和检查更新时才会联网，打开「离线模式」就完全不联网。帮助 ▸ 检查更新… 下载后按 SHA256SUMS 校验；也可设为每周检查一次（默认关闭）。",
+              "en": "Shazao only goes online for web images and update checks, and Offline mode turns off both. Help › Check for updates… verifies downloads against SHA256SUMS; weekly checks are optional (off by default)."
             },
             {
               "zh": "Shazao.ini、Shazao-shortcuts.ini 与用户词典都可直接编辑；升级不会直接删除旧数据。网络共享上的文档断网时也不会卡死。",
               "en": "Shazao.ini, Shazao-shortcuts.ini and the user dictionary stay editable; upgrades never silently delete old data, and documents on a dropped network share won’t freeze the app."
+            },
+            {
+              "zh": "保存方式二选一：自动保存（默认），或者手动保存——改动先存在工作副本里，按 Ctrl+S 才写回原文件，没保存时标签上有圆点。",
+              "en": "Two ways to save: automatically (the default), or manually — changes stay in a working copy until you press Ctrl+S, with a dot on the tab meanwhile."
             }
           ]
         },
         {
-          "shot": "v0620-settings-data.png",
+          "shot": "v088/settings-data.webp",
           "caption": {
-            "zh": "设置 ▸ 数据与存储：历史版本、本地数据与更新",
-            "en": "Settings › Data & storage: history, local data and updates"
+            "zh": "设置 ▸ 文件与保存：历史版本与本地数据",
+            "en": "Settings › Files and saving: history and local data"
           },
           "narrow": true
         }
@@ -702,16 +886,16 @@
               },
               [
                 {
-                  "zh": "单击左上角的程序图标（或右键标题栏任意位置、按 Alt+空格）打开窗口菜单，「置于顶层」让窗口一直浮在其他窗口上面，再选一次取消。",
-                  "en": "Click the app icon at the top-left (or right-click anywhere on the title bar, or press Alt+Space) for the window menu; Always on top keeps the window above others until you choose it again."
+                  "zh": "右键左上角的 ≡（或按 Alt+空格）打开窗口菜单，「置于顶层」让窗口一直浮在其他窗口上面，再选一次取消。",
+                  "en": "Right-click ≡ at the top left (or press Alt+Space) for the window menu; Always on Top keeps the window above others until you choose it again."
                 },
                 {
-                  "zh": "标签开满、标题栏没有空白时，按住程序图标就能拖动窗口。",
-                  "en": "When tabs fill the title bar, hold the app icon to drag the window."
+                  "zh": "标签开满、标题栏没有空白时，按住 ≡ 就能拖动窗口。",
+                  "en": "When tabs fill the title bar, hold ≡ to drag the window."
                 },
                 {
-                  "zh": "首页：双击空白处或按 Enter 新建文件；↑ ↓ 选择最近打开的文件，按数字键直接打开。",
-                  "en": "Home page: double-click an empty area or press Enter for a new file; ↑ ↓ pick a recent file, and number keys open one directly."
+                  "zh": "起始页：按 Enter 新建文件；↑ ↓ 选择最近文件，按数字键直接打开；Ctrl+V 把剪贴板粘贴成新文档。",
+                  "en": "Start page: press Enter for a new file; ↑ ↓ pick a recent file, and number keys open one directly; Ctrl+V pastes the clipboard as a new document."
                 },
                 {
                   "zh": "一次拖入几十个文件时显示进度，按 Esc 可以停止。",
@@ -726,12 +910,12 @@
               },
               [
                 {
-                  "zh": "Ctrl+滚轮放大或缩小正文字号。",
-                  "en": "Ctrl+wheel makes the text larger or smaller."
+                  "zh": "Ctrl+滚轮放大或缩小正文，状态栏显示比例，点一下还原。",
+                  "en": "Ctrl+wheel makes the text larger or smaller; the status bar shows the zoom, and a click resets it."
                 },
                 {
-                  "zh": "双击 Mermaid 图表或图片进入查看：滚轮缩放、拖动查看，双击在适应窗口与 100% 之间切换，Esc 返回。",
-                  "en": "Double-click a Mermaid diagram or image to inspect it: wheel to zoom, drag to pan, double-click to switch between fit and 100%, Esc to return."
+                  "zh": "双击图表、公式或图片进入查看：滚轮缩放、拖动查看，双击在适应窗口与 100% 之间切换，Esc 返回。",
+                  "en": "Double-click a diagram, formula or image to inspect it: wheel to zoom, drag to pan, double-click to switch between fit and 100%, Esc to return."
                 },
                 {
                   "zh": "滚动时大纲展开当前章节、收起其他章节，并高亮当前标题。",
@@ -744,6 +928,10 @@
                 {
                   "zh": "细滚动条上 Shift+单击空白处，直接跳到那个位置。",
                   "en": "Shift+click an empty part of a thin scrollbar to jump straight there."
+                },
+                {
+                  "zh": "设置 ▸ 工具 里可以打开计算器：鼠标停在 0x54010000 这样的数上，看十进制和每一位，还能改数、写算式。",
+                  "en": "Turn on the calculator in Settings › Tools: rest the pointer on a number such as 0x54010000 to see its decimal value and every bit, change it, or type an expression."
                 }
               ]
             ]
@@ -752,8 +940,8 @@
         {
           "shot": "care-pin-top.gif",
           "caption": {
-            "zh": "单击程序图标 ▸ 置于顶层",
-            "en": "Click the app icon › Always on top"
+            "zh": "右键 ≡ ▸ 置于顶层",
+            "en": "Right-click ≡ › Always on Top"
           }
         },
         {
@@ -785,8 +973,8 @@
                   "en": "Drag the ⋮⋮ handle to move a block; drag selected text to move it, or hold Ctrl to copy."
                 },
                 {
-                  "zh": "方向键停在块之间的插入线上时，直接输入就是一个新段落。",
-                  "en": "When the arrow keys stop on the insertion line between blocks, just type to start a new paragraph."
+                  "zh": "没有选中时按 Ctrl+C / Ctrl+X，复制或剪切整行（编辑视图里是整段）。",
+                  "en": "With nothing selected, Ctrl+C / Ctrl+X copies or cuts the whole line (the whole paragraph in the edit view)."
                 },
                 {
                   "zh": "在大纲里拖动标题，整节——连同子标题和正文——一起移到新位置，标题级别不变。",
@@ -805,8 +993,8 @@
                   "en": "Drag a column border to resize; double-click it to fit the content; the table’s right edge can be dragged too."
                 },
                 {
-                  "zh": "粘贴的截图自动保存为 image-日期-时间.png；可以在 设置 ▸ 图片 里填一个图床上传命令（例如 picgo upload），粘贴后在后台上传并改用网址。",
-                  "en": "Pasted screenshots are saved as image-date-time.png; in Settings › Images you can set an upload command (e.g. picgo upload) and pasted images are uploaded in the background and switched to their URLs."
+                  "zh": "粘贴的截图自动保存为 image-日期-时间.png；可以在 设置 ▸ 图片与视频 里填一个图床上传命令（例如 picgo upload），粘贴后在后台上传并改用网址。",
+                  "en": "Pasted screenshots are saved as image-date-time.png; in Settings › Images & video you can set an upload command (e.g. picgo upload) and pasted images are uploaded in the background and switched to their URLs."
                 },
                 {
                   "zh": "删除图片时按引用计数，最后一处引用删掉才移到回收站。",
@@ -905,8 +1093,8 @@
                 [
                   "F10",
                   {
-                    "zh": "打开主菜单",
-                    "en": "Open main menu"
+                    "zh": "打开主菜单（或单按 Alt）",
+                    "en": "Main menu (or tap Alt)"
                   }
                 ],
                 [
@@ -950,6 +1138,55 @@
                     "zh": "设置",
                     "en": "Settings"
                   }
+                ],
+                [
+                  "Ctrl+Shift+N",
+                  {
+                    "zh": "新建纯文本",
+                    "en": "New plain text"
+                  }
+                ],
+                [
+                  "Ctrl+Shift+E",
+                  {
+                    "zh": "打开文件夹",
+                    "en": "Open folder"
+                  }
+                ],
+                [
+                  "Ctrl+R",
+                  {
+                    "zh": "最近打开",
+                    "en": "Open recent"
+                  }
+                ],
+                [
+                  "Ctrl+Shift+P",
+                  {
+                    "zh": "命令面板",
+                    "en": "Command palette"
+                  }
+                ],
+                [
+                  "Ctrl+Shift+A",
+                  {
+                    "zh": "搜索标签页",
+                    "en": "Search tabs"
+                  }
+                ],
+                [
+                  "Ctrl+Shift+T",
+                  {
+                    "zh": "恢复关闭的标签页",
+                    "en": "Reopen closed tab"
+                  }
+                ],
+                [
+                  "Alt+D",
+                  {
+                    "zh": "对比窗口",
+                    "en": "Compare window"
+                  }
                 ]
               ]
             ],
@@ -969,22 +1206,15 @@
                 [
                   "F2",
                   {
-                    "zh": "就地编辑",
-                    "en": "Edit in place"
-                  }
-                ],
-                [
-                  "Esc",
-                  {
-                    "zh": "锁定",
-                    "en": "Lock"
+                    "zh": "锁定 / 编辑",
+                    "en": "Lock / edit"
                   }
                 ],
                 [
                   "F8",
                   {
-                    "zh": "显示 / 隐藏大纲",
-                    "en": "Show / hide outline"
+                    "zh": "显示 / 隐藏侧边栏",
+                    "en": "Show / hide the sidebar"
                   }
                 ],
                 [
@@ -1056,6 +1286,34 @@
                     "zh": "在文件夹中搜索",
                     "en": "Search in folder"
                   }
+                ],
+                [
+                  "Ctrl+Shift+\\",
+                  {
+                    "zh": "分栏：左右 / 上下 / 关闭",
+                    "en": "Split: side by side / stacked / off"
+                  }
+                ],
+                [
+                  "F6",
+                  {
+                    "zh": "切换到另一栏",
+                    "en": "Switch pane"
+                  }
+                ],
+                [
+                  "Alt+Z",
+                  {
+                    "zh": "自动换行",
+                    "en": "Word wrap"
+                  }
+                ],
+                [
+                  "Ctrl+G",
+                  {
+                    "zh": "跳到行",
+                    "en": "Go to line"
+                  }
                 ]
               ]
             ],
@@ -1066,10 +1324,10 @@
               },
               [
                 [
-                  "Ctrl+Alt+1",
+                  "Ctrl+1",
                   {
                     "zh": "一级标题（2–6 同理，0 正文）",
-                    "en": "Heading 1 (2–6 likewise, 0 body)"
+                    "en": "Heading 1 (2–6 likewise, 0 for body)"
                   }
                 ],
                 [
@@ -1276,13 +1534,55 @@
                     "zh": "打开快捷键配置",
                     "en": "Open shortcut config"
                   }
+                ],
+                [
+                  "Ctrl+Enter",
+                  {
+                    "zh": "表格：下方插入行（Ctrl+Shift+Enter 上方）",
+                    "en": "Table: row below (Ctrl+Shift+Enter above)"
+                  }
+                ],
+                [
+                  "Ctrl+D",
+                  {
+                    "zh": "选中下一个相同处（Ctrl+Shift+D 退回）",
+                    "en": "Select next match (Ctrl+Shift+D back)"
+                  }
+                ],
+                [
+                  "Ctrl+Shift+L",
+                  {
+                    "zh": "选中所有相同处",
+                    "en": "Select all matches"
+                  }
+                ],
+                [
+                  "Alt+K",
+                  {
+                    "zh": "标记这个词（Alt+N 下一处）",
+                    "en": "Mark this word (Alt+N next)"
+                  }
+                ],
+                [
+                  "Alt+Shift+F",
+                  {
+                    "zh": "格式化 JSON / XML",
+                    "en": "Format JSON / XML"
+                  }
+                ],
+                [
+                  "Ctrl+Alt+Space",
+                  {
+                    "zh": "记一条闪念（需先开启）",
+                    "en": "Quick note (when turned on)"
+                  }
                 ]
               ]
             ]
           ]
         },
         {
-          "shot": "v0620-settings-keys.png",
+          "shot": "v088/settings-keys.webp",
           "caption": {
             "zh": "设置 ▸ 快捷键：点击后按下新组合键即可修改",
             "en": "Settings › Shortcuts: click and press a new combination"
@@ -1300,8 +1600,8 @@
       "blocks": [
         {
           "p": {
-            "zh": "帮助 ▸ 示例与语法 打开内置的 Markdown 示例；帮助 ▸ 快捷键… 查看全部快捷键。遇到显示错误、编辑问题或有功能建议，欢迎在 GitHub Issues 或小众软件论坛反馈；每个版本的更新与已知问题都在更新日志里。",
-            "en": "Help › Examples & syntax opens a built-in Markdown sample, and Help › Shortcuts… lists every shortcut. Found a glitch or have an idea? Tell us on GitHub Issues or the Appinn forum; every release’s changes and known issues are in the changelog."
+            "zh": "帮助 ▸ 使用指南 和 示例与语法 在当前窗口打开；帮助 ▸ 快捷键… 查看全部快捷键。遇到显示错误、编辑问题或有功能建议，欢迎在 GitHub Issues 或小众软件论坛反馈；每个版本的更新与已知问题都在更新日志里。",
+            "en": "Help › User guide and Examples and Syntax open in the current window, and Help › Shortcuts… lists every shortcut. Found a glitch or have an idea? Tell us on GitHub Issues or the Appinn forum; every release’s changes and known issues are in the changelog."
           }
         },
         {

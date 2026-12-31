@@ -1538,9 +1538,6 @@ header nav a.active {
   grid-column: span 2;
   margin: 0;
 }
-.detail-grid figure:nth-child(n + 4) {
-  grid-column: span 3;
-}
 .detail-grid .screenshot {
   padding: clamp(12px, 2vw, 22px);
   overflow: hidden;
@@ -2500,4 +2497,10 @@ footer small {
     animation: none;
     opacity: 1;
   }
+}
+
+.doc-shot + p,
+.doc-shot + ul,
+dl + p {
+  margin-top: 34px;
 }

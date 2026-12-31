@@ -6,13 +6,15 @@ A Markdown reader and editor.
 
 **From a line of text to something worth sharing.**
 
-Shazao（沙枣） is a lightweight, native Markdown reader and editor for 64-bit Windows 10 and 11. It is built with C++20, Win32, DirectWrite, Direct2D, and WIC, and runs independently of Electron and WebView2.
+Shazao（沙枣） is a lightweight, native Markdown reader and editor for 64-bit Windows 10 and 11. It is built with C++20, Win32, DirectWrite, Direct2D, and WIC, without Electron, and its interface is not a web page.
 
 **Highlights**
 
 **Fast opening · WYSIWYG editing · Rich diagram editing**
 
 **Single EXE · No installation or account required · Works offline · Free**
+
+Windows only for now: one EXE of about 12.5 MB, no installer, no browser wrapper.
 
 
 Notes:
@@ -32,8 +34,8 @@ To install the Store version with WinGet, run this command in Windows Terminal.
 winget install 9NTW7MF81L2X
 ```
 
-- [Download the latest stable release](https://github.com/yakoye/Shazao-markdown/releases/latest): run the EXE directly, or download and extract the win64 ZIP, which includes release notes and third-party notices (and a UPX-compressed copy about 40% of the size, with the same features). Requires 64-bit Windows 10 or 11.
-- History, drafts, recovery copies, image cache, persistent undo, and reading state are stored in `%LOCALAPPDATA%\Shazao` by default and can be managed under Data and Storage in Settings. INI files, shortcuts, and the user dictionary remain editable. Legacy folders such as `Shazao-history` remain readable and are not automatically deleted during upgrades.
+- [Download the latest stable release](https://github.com/yakoye/Shazao-markdown/releases/latest): run the EXE directly, or download and extract the win64 ZIP, which includes release notes and third-party notices. Requires 64-bit Windows 10 or 11.
+- History, drafts, recovery copies, image cache, persistent undo, and reading state are stored in `%LOCALAPPDATA%\Shazao` by default and can be managed under Settings ▸ Files and saving. INI files, shortcuts, and the user dictionary remain editable. Legacy folders such as `Shazao-history` remain readable and are not automatically deleted during upgrades.
 - To carry the app and its data together, for example on a USB drive, create a `Shazao-data` folder next to the EXE; all data is then kept there (portable mode).
 - New versions can be downloaded from Help ▸ Check for updates…, and are verified against the published SHA256SUMS. You can also choose a weekly check in Settings (off by default).
 - See the [changelog](doc/CHANGELOG.md) for changes and [GitHub Releases](https://github.com/yakoye/Shazao-markdown/releases) for previous downloads.
@@ -44,14 +46,16 @@ Shazao combines a lightweight Windows app with tools for reading, writing, and o
 
 - **Quick notes and command palette** · Enable quick notes in Settings to capture and organize ideas as cards. Press Ctrl+Shift+P to find and run menu commands.
 - **Portable and offline** · Run a single EXE without an installer or account. Turn on offline mode or create `Shazao-data` next to the EXE to keep the app and its data together.
-- **Editing and reading** · Switch between WYSIWYG, source, and locked reading. Use focus or typewriter mode, drag or copy paragraphs, reveal nearby Markdown syntax, and find and replace with regular expressions in the document or a selection.
-- **Large files** · In testing, a 1 GB file showed its text in about 2 seconds. Edits, undo, and saves work incrementally. Files over 64 MB save in the background.
-- **Rich Markdown** · Render Mermaid diagrams, LaTeX math, GFM and static HTML tables, task lists, footnotes, and alerts. Use text colors, superscripts, subscripts, and syntax highlighting, and copy Mermaid diagrams as SVG.
-- **Code and plain text** · Open common source and text files with syntax highlighting, selectable code themes, line numbers, line and column navigation, and comment shortcuts.
-- **Document organization** · Use the file tree, outline, heading folding, favorites, recent files, tags, and folder search. Select multiple sidebar items, search tabs and drag them between windows, and preview Wiki links and other links on hover.
+- **Editing and reading** · Switch between WYSIWYG, source, and locked reading. Use focus or typewriter mode, or split the window side by side or stacked with both panes scrolling together. Drag or copy paragraphs, edit several places at once, and find and replace in the document, a selection, or a whole folder.
+- **Large files** · In testing, a 1 GB file showed its text in about 1 second. Edits, undo, and saves work incrementally. Files over 64 MB save in the background.
+- **Rich Markdown** · Render Mermaid diagrams, LaTeX math, GFM and static HTML tables, task lists, footnotes, and alerts. Use text colors, superscripts, subscripts, and syntax highlighting, copy Mermaid diagrams as SVG, and play videos inside the document.
+- **Tables** · Add, remove, and move rows and columns, resize, align, sort, merge, and split directly in the page. HTML tables can be edited in place, and CSV files open in aligned columns with sorting, filtering, and duplicate removal.
+- **Code and plain text** · Open common source and text files with syntax highlighting, folding, a function outline, bookmarks, line and column navigation, and comment shortcuts. Format JSON and XML, and follow logs as they grow.
+- **Compare and merge** · Compare two files or folders side by side, edit them there, and copy changes across. Binary files compare in hex, and Git conflicts can be resolved in a three-way merge.
+- **Document organization** · Use the file tree, outline, heading folding, favorites, recent files, tags, and folder search. Select multiple sidebar items, search tabs and drag them between windows, see which documents link to the current one, and preview Wiki links and other links on hover.
 - **Images and rich text** · Paste from browsers, Word, or Excel to convert supported structure to Markdown. View, resize, replace, or compress images, and convert between local files and embedded Base64 images.
-- **Import and export** · Import Word documents and export HTML, PDF, Word, EPUB, or a single Markdown file with embedded images. Customize export layout and use CSS templates for batch HTML or PDF export. PDF export uses Edge or Chrome.
-- **History and recovery** · Compare and restore local versions, recover drafts after a crash, undo across sessions, and resume reading where you left off.
+- **Import and export** · Import Word documents and export HTML, PDF, Word, EPUB, a long picture, or a single Markdown file with embedded images. You can also copy text formatted for WeChat articles. Customize export layout and use CSS templates for batch HTML or PDF export. PDF export uses an installed browser such as Edge or Chrome.
+- **Saving and recovery** · Save automatically, or manually with Ctrl+S. Compare and restore local versions, recover drafts after a crash, undo across sessions, and resume reading where you left off.
 - **Appearance and languages** · Customize themes, fonts, line spacing, characters per line, interface text size, and shortcuts. Set a separate appearance per folder, search Settings, and choose between Simplified Chinese, Traditional Chinese, and English.
 
 ## Background
@@ -74,7 +78,7 @@ That is why I named this app **Shazao**. To me, it carries memories of northwest
 
 It started as a small tool for comfortably opening and reading Markdown files. Over time, I added editing, tables, images, export, Mermaid, an outline, and search. It has grown into a tool for everyday Markdown reading and writing.
 
-Shazao is a **native Windows Markdown reader and editor**, built with C++20, Win32, DirectWrite, Direct2D, and WIC. It does not use Electron or require WebView2, and remains a single EXE.
+Shazao is a **native Windows Markdown reader and editor**, built with C++20, Win32, DirectWrite, Direct2D, and WIC. It does not use Electron, and draws its whole interface itself, in a single EXE. (Only playing a video inside a document uses the WebView2 that comes with Windows.)
 
 I want it to be straightforward to use:
 
@@ -91,7 +95,7 @@ I care about **opening speed, scrolling, input responsiveness, and large-documen
 
 ### Screenshots
 
-These are actual screenshots of `v0.6.20`, using the same set of [demo documents](demo/README.md).
+These are actual screenshots of `v0.8.8`, using the same set of [demo documents](demo/README.md).
 
 **Open, read, write · Shazao Light**
 
@@ -133,12 +137,12 @@ For a closer look at its compact design and everyday workflow, see [Small, fast,
 
 Stability and data safety come first. Feedback is addressed and verified one item at a time. The following items are planned; see the [roadmap](doc/PUBLIC_ROADMAP.md) for progress and priorities:
 
-- Split windows with one group of tabs per pane and the ability to move or copy tabs between panes.
-- Add cumulative selection and simultaneous editing with Ctrl+D, and improve autosave controls.
-- Continue refining movement between tabs and windows, table editing, and diagram text layout.
-- Improve Wiki link usability.
-- Improve update checking and help, and keep reviewing the English and Traditional Chinese interfaces.
-- Continue improving support for large images and more Mermaid/SVG features, and validating IMEs, multiple DPI settings, and export pagination.
+- Refine what is already there first: working with tables, lists, split panes, and the compare window.
+- Keep improving Chinese typography and the fidelity of Word, PDF, and HTML export.
+- Improve diagram text layout and support more Mermaid and SVG syntax.
+- Keep startup, scrolling, typing, and large files fast, with measurements for every version.
+- Improve the help, and keep reviewing the English and Traditional Chinese interfaces.
+- Keep validating IMEs, displays with different scaling, and export pagination.
 
 ## Version history
 

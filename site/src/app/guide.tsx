@@ -19,7 +19,7 @@ type Block = {
 type Section = { id: string; title: Text; blocks: Block[] };
 
 const guide = content as unknown as { hero: Text; sections: Section[] };
-const NEW_TAG = /^(0\.6\.2\d) /;
+const NEW_TAG = /^(0\.\d+\.\d+) /;
 
 function Keys({ combo }: { combo: string }) {
   const parts = combo === "Ctrl+=" ? ["Ctrl", "="] : combo.split("+").filter(Boolean);

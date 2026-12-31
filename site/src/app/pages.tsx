@@ -222,103 +222,235 @@ const translations: Record<string, { tw: string; en: string }> = {
   更多细节: { tw: "更多細節", en: "A closer look" },
   查看使用指南: { tw: "查看使用指南", en: "Read the guide" },
   "用不同的图，讲不同的事": { tw: "用不同的圖，講不同的事", en: "A different diagram for each story" },
-  段落抓手与表格工具条: { tw: "段落抓手與表格工具列", en: "Block handles and the table toolbar" },
-  "Chrome 式标签，一起变窄": { tw: "Chrome 式標籤，一起變窄", en: "Chrome-style tabs that shrink together" },
-  "源码视图，随时切换": { tw: "原始碼檢視，隨時切換", en: "Source view, one keystroke away" },
   "插入 ▸ 图表：8 个 Mermaid 模板": { tw: "插入 ▸ 圖表：8 個 Mermaid 範本", en: "Insert › Diagram: eight Mermaid templates" },
   "设置：配色方案即点即预览": { tw: "設定：配色方案即點即預覽", en: "Settings: preview a theme in one click" },
   "切换视图，光标闪一下": { tw: "切換檢視，游標閃一下", en: "The caret flashes on switch" },
   "在编辑与源码之间切换时，光标处短暂高亮，马上找到刚才写到哪里。": { tw: "在編輯與原始碼之間切換時，游標處短暫高亮，馬上找到剛才寫到哪裡。", en: "Switching between edit and source briefly highlights the caret, so you instantly see where you were." },
-  "按住图标拖动窗口": { tw: "按住圖示拖動視窗", en: "Drag the window by its icon" },
-  "标签开满、标题栏没有空白时，按住左上角的程序图标也能移动窗口。": { tw: "標籤開滿、標題列沒有空白時，按住左上角的程式圖示也能移動視窗。", en: "When tabs fill the title bar, hold the app icon at the top-left to move the window." },
-  "块的上下，都能插入空行": { tw: "區塊的上下，都能插入空行", en: "Room above and below every block" },
-  "代码块、表格、引用的上方和下方点一下“+”，就能插入空行继续写。": { tw: "程式碼區塊、表格、引用的上方和下方點一下「+」，就能插入空行繼續寫。", en: "Click + above or below a code block, table or quote to add an empty line and keep writing." },
   "表格列宽，拖一下就好": { tw: "表格欄寬，拖一下就好", en: "Resize columns by dragging" },
   "按住列之间的边线左右拖动，直接调整列宽；双击边线，按内容自动适配。": { tw: "按住欄之間的邊線左右拖動，直接調整欄寬。", en: "Drag the border between table columns to set their width." },
   "大纲自动跟随展开": { tw: "大綱自動跟隨展開", en: "The outline follows along" },
   "滚动或移动光标时，大纲自动展开到当前标题并高亮。": { tw: "捲動或移動游標時，大綱自動展開到目前標題並高亮。", en: "As you scroll or move the caret, the outline expands to the current heading and highlights it." },
   贴心细节: { tw: "貼心細節", en: "Thoughtful touches" },
   "那些用久了才会发现的小事。": { tw: "那些用久了才會發現的小事。", en: "Small things you notice the longer you use it." },
-  "约 9 MB": { tw: "約 9 MB", en: "≈ 9 MB" },
-  "单个 EXE，UPX 版约 3.7 MB": { tw: "單個 EXE，UPX 版約 3.7 MB", en: "single EXE; UPX build ≈ 3.7 MB" },
-  "0.46 秒": { tw: "0.46 秒", en: "0.46 s" },
-  "启动到可以操作（中位数）": { tw: "啟動到可以操作（中位數）", en: "launch to responsive (median)" },
-  "1 GB → 1.8 秒": { tw: "1 GB → 1.8 秒", en: "1 GB → 1.8 s" },
-  "显示正文；4 GB 约 8.8 秒": { tw: "顯示正文；4 GB 約 8.8 秒", en: "to first text; 4 GB ≈ 8.8 s" },
   "12 万个标题": { tw: "12 萬個標題", en: "120,000 headings" },
   "大纲 0.6 秒可用，F8 开合 0.1 秒": { tw: "大綱 0.6 秒可用，F8 開合 0.1 秒", en: "outline ready in 0.6 s, F8 in 0.1 s" },
   "100 万个公式": { tw: "100 萬個公式", en: "1,000,000 formulas" },
   "45 MB 文档 0.67 秒打开，滚动每帧 3 毫秒": { tw: "45 MB 文件 0.67 秒開啟，滾動每幀 3 毫秒", en: "45 MB file opens in 0.67 s, 3 ms per frame" },
-  "50 个文件": { tw: "50 個檔案", en: "50 files" },
-  "一次拖入 0.4～0.9 秒全部打开": { tw: "一次拖入 0.4～0.9 秒全部開啟", en: "dropped at once, open in 0.4–0.9 s" },
   "只处理改动的部分": { tw: "只處理改動的部分", en: "Only touch what changed" },
   "改一个字只重新解析附近的块；64 MB 以上的文档分段多线程解析；超过 8 MB 的文件保存时只写改动的那一段；64 MB 以上在后台保存，失败可重试。": { tw: "改一個字只重新解析附近的塊；64 MB 以上的文件分段多執行緒解析；超過 8 MB 的檔案儲存時只寫改動的那一段；64 MB 以上在後臺儲存，失敗可重試。", en: "Typing re-parses only the nearby blocks; documents over 64 MB parse in parallel segments; files over 8 MB save only the changed range, and files over 64 MB save in the background with retry on failure." },
   "文字不会丢": { tw: "文字不會丟", en: "Your text stays safe" },
-  "自动历史快照（默认每 10 分钟、每文档 50 份），可比较、恢复；停顿时写恢复副本；持久撤销在关闭后仍可用；删除图片按引用计数，最后一处引用删掉才进回收站。": { tw: "自動歷史快照（預設每 10 分鐘、每文件 50 份），可比較、恢復；停頓時寫恢復副本；持久撤銷在關閉後仍可用；刪除圖片按引用計數，最後一處引用刪掉才進回收站。", en: "Automatic history snapshots (every 10 minutes, 50 per document) you can compare and restore; recovery copies while you pause; undo that survives closing; deleted images go to the Recycle Bin only when the last reference is gone." },
   "只在加载网络图片和检查更新时联网，检查更新默认关闭；下载的新版本按 SHA256SUMS 校验。没有账号，没有统计。": { tw: "只在載入網路圖片和檢查更新時聯網，檢查更新預設關閉；下載的新版本按 SHA256SUMS 校驗。沒有賬號，沒有統計。", en: "Shazao goes online only to load web images and to check for updates (off by default); downloads are verified against SHA256SUMS. No account, no analytics." },
   "界面自己画": { tw: "介面自己畫", en: "A UI drawn by hand" },
-  "C++20、Win32、DirectWrite、Direct2D、WIC，不用 Electron，也不需要 WebView2。标题栏、标签、细滚动条、图标都自己绘制，直线落在整像素上，高缩放下不发虚。": { tw: "C++20、Win32、DirectWrite、Direct2D、WIC，不用 Electron，也不需要 WebView2。標題欄、標籤、細捲軸、圖示都自己繪製，直線落在整畫素上，高縮放下不發虛。", en: "C++20, Win32, DirectWrite, Direct2D and WIC — no Electron, no WebView2. Title bar, tabs, thin scrollbars and icons are drawn directly, snapped to whole pixels so they stay crisp at high DPI." },
   "每版都整版回归": { tw: "每版都整版迴歸", en: "Full regression every release" },
-  "62 项核心测试，近 400 步界面自动化回归，三种语言的界面文字逐条校验；公式按 KaTeX 支持表 997 例与 MathJax 2635 个官方测例对照。发布说明如实写出没通过的项和已知问题。": { tw: "62 項核心測試，近 400 步介面自動化迴歸，三種語言的介面文字逐條校驗；公式按 KaTeX 支援表 997 例與 MathJax 2635 個官方測例對照。釋出說明如實寫出沒透過的項和已知問題。", en: "62 core tests, a UI regression of nearly 400 steps, and every interface string checked in three languages; math is checked against KaTeX’s 997 examples and MathJax’s 2,635 official tests. Release notes list what failed and what is still known to be broken." },
   "跟着反馈改": { tw: "跟著反饋改", en: "Built from feedback" },
   "论坛和 GitHub 上的反馈逐条处理：拖入几十个文件变慢、设置窗口乱码、公式显示不对，修好后写进下一版的发布说明，并注明来自哪一楼、哪个 issue。": { tw: "論壇和 GitHub 上的反饋逐條處理：拖入幾十個檔案變慢、設定視窗亂碼、公式顯示不對，修好後寫進下一版的釋出說明，並註明來自哪一樓、哪個 issue。", en: "Reports from the forum and GitHub are handled one by one — slow multi-file drops, garbled settings text, wrong formulas — and the fix goes into the next release notes with the post or issue it came from." },
   "图表和公式，直接显示": { tw: "圖表和公式，直接顯示", en: "Diagrams and math, rendered inline" },
-  "流程图、时序图、甘特图、思维导图、ER 图等 Mermaid 图表；KaTeX 支持表 997 个示例全部能读，physics、mhchem 化学式也行；图里的文字能选中复制。": { tw: "流程圖、時序圖、甘特圖、思維導圖、ER 圖等 Mermaid 圖表；KaTeX 支援表 997 個示例全部能讀，physics、mhchem 化學式也行；圖裡的文字能選中複製。", en: "Mermaid flowcharts, sequence, Gantt, mindmap, ER and more; all 997 KaTeX examples render, plus physics and mhchem chemistry; text inside diagrams can be selected and copied." },
   "几百页也不迷路": { tw: "幾百頁也不迷路", en: "Hundreds of pages, still oriented" },
   "文件树、大纲（左侧 / 右侧 / 切换）、标题折叠，大纲随位置自动展开；每份文件记住读到哪里。": { tw: "檔案樹、大綱（左側 / 右側 / 切換）、標題摺疊，大綱隨位置自動展開；每份檔案記住讀到哪裡。", en: "File tree, outline (left, right or toggled) and folding headings; the outline follows your position, and each file remembers where you stopped." },
   "链接悬停就能看": { tw: "連結懸停就能看", en: "Hover a link to look inside" },
-  "网页、图片、文件夹、标题，以及文本和 Markdown 文件开头 14 行；front matter 标签和 Wiki 链接把文档连起来。": { tw: "網頁、圖片、資料夾、標題，以及文字和 Markdown 檔案開頭 14 行；front matter 標籤和 Wiki 連結把文件連起來。", en: "Web pages, images, folders, headings, and the first 14 lines of text or Markdown files; front matter tags and Wiki links tie documents together." },
   "从 Word、Excel、网页粘贴": { tw: "從 Word、Excel、網頁貼上", en: "Paste from Word, Excel and the web" },
   "标题、列表、链接、表格和图片尽量转成 Markdown；Excel 单元格超出表格时自动补行补列。": { tw: "標題、列表、連結、表格和圖片儘量轉成 Markdown；Excel 單元格超出表格時自動補行補列。", en: "Headings, lists, links, tables and images become Markdown; pasting more Excel cells than fit extends the table." },
   "17 套配色，浅深各选": { tw: "17 套配色，淺深各選", en: "17 schemes, light and dark" },
   "Shazao、Dracula、One Dark、Tokyo Night、Nord、Solarized、GitHub、Catppuccin 等；字体、行距、正文宽度、专注与打字机模式；界面有简体、繁體和 English。": { tw: "Shazao、Dracula、One Dark、Tokyo Night、Nord、Solarized、GitHub、Catppuccin 等；字型、行距、正文寬度、專注與打字機模式；介面有簡體、繁體和 English。", en: "Shazao, Dracula, One Dark, Tokyo Night, Nord, Solarized, GitHub, Catppuccin and more; fonts, spacing, text width, focus and typewriter modes; UI in Simplified, Traditional Chinese and English." },
   "写完带走": { tw: "寫完帶走", en: "Take it anywhere" },
-  "HTML、单文件 HTML、PDF（带书签，长表格跨页接排）、Word、EPUB，图片内嵌的单个 .md；CSS 模板批量导出。": { tw: "HTML、單檔案 HTML、PDF（帶書籤，長表格跨頁接排）、Word、EPUB，圖片內嵌的單個 .md；CSS 模板批次匯出。", en: "HTML, single-file HTML, PDF (with bookmarks; long tables flow across pages), Word, EPUB, and a single .md with images embedded; batch export with a CSS template." },
   "这么小的体积真的无敌了": { tw: "這麼小的體積真的無敵了", en: "Tiny and unbeatable." },
   "卧槽，好久没见到过这么精品的了。打开速度极快，而且非常轻量": { tw: "臥槽，好久沒見到過這麼精品的了。開啟速度極快，而且非常輕量", en: "Haven’t seen something this polished in ages. Opens incredibly fast and is very light." },
   "很快，更新快、启动快，替换掉tinta、typora及其它md阅读、编辑器了": { tw: "很快，更新快、啟動快，替換掉tinta、typora及其它md閱讀、編輯器了", en: "Fast updates, fast start — it replaced Tinta, Typora and my other Markdown tools." },
   "真的很棒，在此之前我一直用 sublime text 编辑 md 文档……我看中的是资源消耗和响应速度": { tw: "真的很棒，在此之前我一直用 sublime text 編輯 md 文件……我看中的是資源消耗和響應速度", en: "Really great. I used Sublime Text for Markdown before… what I care about is resource use and responsiveness." },
   "好用！！使用轻快，功能全面，目前在我的使用场景已经替代Typora了": { tw: "好用！！使用輕快，功能全面，目前在我的使用場景已經替代Typora了", en: "Light, complete, and it has replaced Typora for what I do." },
   "沙枣真是越用越顺手": { tw: "沙棗真是越用越順手", en: "The more I use Shazao, the better it feels." },
-  "打开就读，": { tw: "開啟就讀，", en: "Open to read," },
-  "落笔就写": { tw: "落筆就寫", en: "type to write" },
   "Windows 原生 Markdown 阅读与编辑器。": { tw: "Windows 原生 Markdown 閱讀與編輯器。", en: "A native Markdown reader and editor for Windows." },
-  "一个约 9 MB 的 EXE，0.46 秒启动；直接在排版好的页面里编辑，1 GB 的文件约 2 秒显示正文。": { tw: "一個約 9 MB 的 EXE，0.46 秒啟動；直接在排版好的頁面裡編輯，1 GB 的檔案約 2 秒顯示正文。", en: "One ≈ 9 MB EXE that starts in 0.46 s. Edit right in the rendered page; a 1 GB file shows its text in about 2 seconds." },
-  "本机实测数据，来自各版本发布说明。": { tw: "本機實測資料，來自各版本釋出說明。", en: "Measured on the developer’s machine; figures come from each release’s notes." },
   "实测": { tw: "實測", en: "Measured" },
   "同一份文档，三种视图": { tw: "同一份文件，三種檢視", en: "One document, three views" },
-  "编辑视图里直接改排版后的内容；Ctrl+/ 切到源码，光标处会闪一下；Esc 锁定只读。三种视图共用一套撤销。": { tw: "編輯檢視裡直接改排版後的內容；Ctrl+/ 切到原始碼，游標處會閃一下；Esc 鎖定只讀。三種檢視共用一套撤銷。", en: "Edit the rendered page directly; Ctrl+/ switches to source and flashes the caret; Esc locks it read-only. All three views share one undo history." },
   "功能": { tw: "功能", en: "Features" },
   "日常要用的，都在一个窗口里": { tw: "日常要用的，都在一個視窗裡", en: "What you use every day, in one window" },
-  "阅读、编辑、图表、导出，不用装插件。": { tw: "閱讀、編輯、圖表、匯出，不用裝外掛。", en: "Reading, editing, diagrams and export — no plugins to install." },
   "怎么做的": { tw: "怎麼做的", en: "How it’s built" },
   "专门为快和稳做的设计": { tw: "專門為快和穩做的設計", en: "Designed to be fast and dependable" },
-  "不基于 Electron，不需要 WebView2，不套网页壳。": { tw: "不基於 Electron，不需要 WebView2，不套網頁殼。", en: "No Electron, no WebView2, no web wrapper." },
   "用户怎么说": { tw: "使用者怎麼說", en: "What users say" },
   "来自小众软件论坛的真实反馈": { tw: "來自小眾軟體論壇的真實反饋", en: "Real feedback from the Appinn forum" },
   "查看全部讨论": { tw: "檢視全部討論", en: "Read the whole thread" },
   "还在开发，暂无预计时间": { tw: "還在開發，暫無預計時間", en: "In development, no date yet" },
-  "Shazao-markdown.exe 约 9.5 MB，下载后双击运行，不需要安装向导。": { tw: "Shazao-markdown.exe 約 9.5 MB，下載後雙擊執行，不需要安裝嚮導。", en: "Shazao-markdown.exe is about 9.5 MB: download, double-click, done — no installer." },
   "商店版自动更新；新版本在商店审核通过后上架。": { tw: "商店版自動更新；新版本在商店稽核透過後上架。", en: "The Store version updates itself; new releases appear after Store review." },
   "在 EXE 旁边新建 Shazao-data 文件夹，设置、历史版本和缓存都存在里面，整个文件夹放进 U 盘就能带走。": { tw: "在 EXE 旁邊新建 Shazao-data 資料夾，設定、歷史版本和快取都存在裡面，整個資料夾放進 U 盤就能帶走。", en: "Create a Shazao-data folder next to the EXE and settings, history and caches live there — copy the folder to a USB stick and go." },
-  "每个版本附 SHA256SUMS；ZIP 约 8 MB，含版本说明、第三方声明和约 3.7 MB 的 UPX 压缩版。": { tw: "每個版本附 SHA256SUMS；ZIP 約 8 MB，含版本說明、第三方宣告和約 3.7 MB 的 UPX 壓縮版。", en: "Every release ships SHA256SUMS. The ≈ 8 MB ZIP adds release notes, third-party notices and a ≈ 3.7 MB UPX build." },
   "只在加载网络图片和检查更新时联网；检查更新默认关闭。": { tw: "只在載入網路圖片和檢查更新時聯網；檢查更新預設關閉。", en: "Online only for web images and update checks; update checks are off by default." },
   "便携模式": { tw: "便攜模式", en: "Portable mode" },
   "Windows 10 / 11 64 位 · 免安装 · 免账号 · 默认不联网 · 免费": { tw: "Windows 10 / 11 64 位 · 免安裝 · 免賬號 · 預設不聯網 · 免費", en: "Windows 10 / 11 64-bit · No install · No account · Offline by default · Free" },
   "一键置于顶层": { tw: "一鍵置於頂層", en: "Keep it on top" },
-  "单击左上角的程序图标，选「置于顶层」，窗口就一直浮在其他窗口上面，对照着资料写很方便；再点一次取消。": { tw: "單擊左上角的程式圖示，選「置於頂層」，視窗就一直浮在其他視窗上面，對照著資料寫很方便；再點一次取消。", en: "Click the app icon at the top-left and choose Always on top — handy when writing next to reference material; choose it again to turn it off." },
   "双击图表，放大细看": { tw: "雙擊圖表，放大細看", en: "Double-click a diagram to zoom" },
   "双击 Mermaid 图表或图片进入查看：滚轮缩放、拖动查看，双击在适应窗口与 100% 之间切换，Esc 返回。": { tw: "雙擊 Mermaid 圖表或圖片進入檢視：滾輪縮放、拖動檢視，雙擊在適應視窗與 100% 之間切換，Esc 返回。", en: "Double-click a Mermaid diagram or image to inspect it: wheel to zoom, drag to pan, double-click to switch between fit and 100%, Esc to go back." },
   "在大纲里拖动整节": { tw: "在大綱裡拖動整節", en: "Move whole sections in the outline" },
   "把大纲里的标题拖到别处，这一节连同子标题和正文一起搬过去，标题级别不变。": { tw: "把大綱裡的標題拖到別處，這一節連同子標題和正文一起搬過去，標題級別不變。", en: "Drag a heading in the outline and the whole section — subheadings and text included — moves with it, keeping its level." },
   "双击选词，三击选段": { tw: "雙擊選詞，三擊選段", en: "Double-click a word, triple-click a paragraph" },
   "中文按词选中，接着输入就替换它；三击选中整段，列表项、引用、标题同样。": { tw: "中文按詞選中，接著輸入就替換它；三擊選中整段，列表項、引用、標題同樣。", en: "Chinese text is selected word by word — type to replace it; triple-click selects the whole paragraph, list item, quote or heading." },
-  "按住列之间的边线左右拖动，直接调整列宽；双击边线，按内容自动适配。": { tw: "按住列之間的邊線左右拖動，直接調整列寬；雙擊邊線，按內容自動適配。", en: "Drag the border between columns to resize them; double-click a border to fit the column to its content." },
   沙米: { tw: "沙米", en: "Sand" },
   枝绿: { tw: "枝綠", en: "Branch green" },
   枣红: { tw: "棗紅", en: "Shazao red" },
   沙黄: { tw: "沙黃", en: "Dune gold" },
   夜墨: { tw: "夜墨", en: "Night ink" },
+  "编辑视图里直接改排版后的内容；Ctrl+/ 切到源码，光标处会闪一下；F2 锁定只读。三种视图共用一套撤销，也可以分栏对照着看。": {
+    tw: "編輯檢視裡直接改排版後的內容；Ctrl+/ 切到原始碼，游標處會閃一下；F2 鎖定唯讀。三種檢視共用一套復原，也可以分欄對照著看。",
+    en: "Edit the rendered page directly; Ctrl+/ switches to source and the caret flashes; F2 locks the document. All three share one undo history, and you can split the window to see two at once.",
+  },
+  "约 12.5 MB": {
+    tw: "約 12.5 MB",
+    en: "~12.5 MB",
+  },
+  "单个 EXE；下载包约 6.7 MB": {
+    tw: "單個 EXE；下載包約 6.7 MB",
+    en: "One EXE; the download is about 6.7 MB",
+  },
+  "0.19 秒": {
+    tw: "0.19 秒",
+    en: "0.19 s",
+  },
+  "冷启动到窗口出现（小文档）": {
+    tw: "冷啟動到視窗出現（小文件）",
+    en: "Cold start to a window, small document",
+  },
+  "1 GB → 1 秒": {
+    tw: "1 GB → 1 秒",
+    en: "1 GB → 1 s",
+  },
+  "打开并排好版；第 5 个窗口 0.07 秒": {
+    tw: "開啟並排好版；第 5 個視窗 0.07 秒",
+    en: "Opened and laid out; a fifth window takes 0.07 s",
+  },
+  "100 万行 CSV": {
+    tw: "100 萬行 CSV",
+    en: "1M-row CSV",
+  },
+  "筛选一次约 0.12 秒": {
+    tw: "篩選一次約 0.12 秒",
+    en: "Filtered in about 0.12 s",
+  },
+  "本机实测：前三项和 CSV 筛选为 v0.8.7（2026 年 12 月），其余来自较早版本的发布说明。": {
+    tw: "本機實測：前三項和 CSV 篩選為 v0.8.7（2026 年 12 月），其餘來自較早版本的發布說明。",
+    en: "Measured on our own PC: the first three and the CSV filter with v0.8.7 (December 2026), the others from earlier release notes.",
+  },
+  "C++20、Win32、DirectWrite、Direct2D、WIC，不用 Electron，界面也不是网页。标题栏、标签、细滚动条、图标都自己绘制，直线落在整像素上，高缩放下不发虚。只有在文档里播放视频时，才用到 Windows 自带的 WebView2。": {
+    tw: "C++20、Win32、DirectWrite、Direct2D、WIC，不用 Electron，介面也不是網頁。標題列、標籤、細捲軸、圖示都自己繪製，直線落在整像素上，高縮放下不發虛。只有在文件裡播放影片時，才用到 Windows 自帶的 WebView2。",
+    en: "C++20, Win32, DirectWrite, Direct2D and WIC — no Electron, and the interface is not a web page. Title bar, tabs, thin scrollbars and icons are drawn by Shazao itself, with lines on whole pixels so nothing blurs at high scaling. Only playing a video inside a document uses the WebView2 that comes with Windows.",
+  },
+  "不基于 Electron，不套网页壳。": {
+    tw: "不基於 Electron，不套網頁殼。",
+    en: "No Electron, no web wrapper.",
+  },
+  "自动历史快照（默认每 10 分钟、每文档 50 份），可比较、恢复；停顿时写恢复副本；持久撤销在关闭后仍可用；自动保存或自己按 Ctrl+S，随你选；删除图片按引用计数，最后一处引用删掉才进回收站。": {
+    tw: "自動歷史快照（預設每 10 分鐘、每文件 50 份），可比較、恢復；停頓時寫恢復副本；持久復原在關閉後仍可用；自動儲存或自己按 Ctrl+S，隨你選；刪除圖片按引用計數，最後一處引用刪掉才進資源回收筒。",
+    en: "Automatic snapshots (every 10 minutes, 50 per document by default) you can compare and restore; recovery copies while you pause; undo that survives closing the file; automatic saving or your own Ctrl+S, whichever you prefer; and images go to the Recycle Bin only when their last reference is gone.",
+  },
+  "125 组核心测试、810 步界面自动化回归，三种语言的界面文字逐条校验；公式按 KaTeX 支持表 997 例与 MathJax 2635 个官方测例对照。发布说明如实写出已知问题。": {
+    tw: "125 組核心測試、810 步介面自動化回歸，三種語言的介面文字逐條驗證；公式按 KaTeX 支援表 997 例與 MathJax 2635 個官方測例對照。發布說明如實寫出已知問題。",
+    en: "125 groups of core tests and an 810-step automated interface regression; every interface text checked in three languages; math compared with 997 KaTeX examples and 2,635 official MathJax tests. Release notes state the known issues plainly.",
+  },
+  "流程图、时序图、甘特图、思维导图、ER 图等 Mermaid 图表；KaTeX 支持表 997 个示例全部能读，physics、mhchem 化学式也行；图里的文字能选中复制，也能直接改。": {
+    tw: "流程圖、時序圖、甘特圖、思維導圖、ER 圖等 Mermaid 圖表；KaTeX 支援表 997 個示例全部能讀，physics、mhchem 化學式也行；圖裡的文字能選取複製，也能直接改。",
+    en: "Flowcharts, sequence, Gantt, mindmap, ER and more Mermaid diagrams; all 997 KaTeX examples, plus physics and mhchem; text inside diagrams can be selected, copied and edited in place.",
+  },
+  "网页、图片、文件夹、标题，以及文本和 Markdown 文件开头 14 行；打 [[ 就能链接到另一篇，侧栏能看到谁链接到这篇。": {
+    tw: "網頁、圖片、資料夾、標題，以及文字和 Markdown 檔案開頭 14 行；打 [[ 就能連結到另一篇，側欄能看到誰連結到這篇。",
+    en: "Web pages, images, folders, headings, and the first 14 lines of text and Markdown files; type [[ to link another document, and see in the sidebar what links here.",
+  },
+  "HTML、单文件 HTML、PDF（带书签，长表格跨页接排）、Word、EPUB、长图、公众号格式，图片内嵌的单个 .md；CSS 模板批量导出。": {
+    tw: "HTML、單檔案 HTML、PDF（帶書籤，長表格跨頁接排）、Word、EPUB、長圖、公眾號格式，圖片內嵌的單個 .md；CSS 範本批量匯出。",
+    en: "HTML, single-file HTML, PDF (bookmarks, long tables across pages), Word, EPUB, a long picture, a format for WeChat articles, and one .md with images embedded; batch export with CSS templates.",
+  },
+  "阅读、编辑、图表、对比、导出，不用装插件。": {
+    tw: "閱讀、編輯、圖表、對比、匯出，不用裝外掛。",
+    en: "Reading, editing, diagrams, comparing and exporting — no plugins needed.",
+  },
+  "对比文件，也对比文件夹": {
+    tw: "對比檔案，也對比資料夾",
+    en: "Compare files and folders",
+  },
+  "两边对齐，改过的字标出来，直接就能改、能复制到另一边；二进制按十六进制比；Git 冲突分三栏合并。": {
+    tw: "兩邊對齊，改過的字標出來，直接就能改、能複製到另一邊；二進位按十六進位比；Git 衝突分三欄合併。",
+    en: "Both sides line up with changed words marked; edit either side or copy a change across. Binary files compare in hex, and Git conflicts merge in three columns.",
+  },
+  "对比两个文件": {
+    tw: "對比兩個檔案",
+    en: "Comparing two files",
+  },
+  "一闪念，随手记下": {
+    tw: "一閃念，隨手記下",
+    en: "Catch a passing thought",
+  },
+  "在任何程序里按 Ctrl+Alt+空格 记一句，每天存成一个 Markdown 文件；可以加标签、列待办、搜索。默认关闭。": {
+    tw: "在任何程式裡按 Ctrl+Alt+空格 記一句，每天存成一個 Markdown 檔案；可以加標籤、列待辦、搜尋。預設關閉。",
+    en: "Press Ctrl+Alt+Space in any program to jot a line; each day becomes one Markdown file, with tags, to-dos and search. Off by default.",
+  },
+  "闪念列表": {
+    tw: "閃念清單",
+    en: "The list of quick notes",
+  },
+  "分栏：左边排版，右边源码": {
+    tw: "分欄：左邊排版，右邊原始碼",
+    en: "Split view: rendered page and source",
+  },
+  "表格：行列小方块，点一下就能改": {
+    tw: "表格：行列小方塊，點一下就能改",
+    en: "Tables with row and column grips",
+  },
+  "CSV：按列对齐、排序、筛选": {
+    tw: "CSV：按列對齊、排序、篩選",
+    en: "CSV: aligned, sortable, filterable",
+  },
+  "对比两个文件夹": {
+    tw: "對比兩個資料夾",
+    en: "Comparing two folders",
+  },
+  "三方合并，处理 Git 冲突": {
+    tw: "三方合併，處理 Git 衝突",
+    en: "Three-way merge for Git conflicts",
+  },
+  "命令面板：几个字找到命令": {
+    tw: "命令面板：幾個字找到命令",
+    en: "Command palette: find any command",
+  },
+  "起始页：最近的文件和文件夹": {
+    tw: "起始頁：最近的檔案和資料夾",
+    en: "Start page: recent files and folders",
+  },
+  "按住菜单按钮拖动窗口": {
+    tw: "按住選單按鈕拖動視窗",
+    en: "Drag the window by its menu button",
+  },
+  "标签开满、标题栏没有空白时，按住左上角的 ≡ 也能移动窗口。": {
+    tw: "標籤開滿、標題列沒有空白時，按住左上角的 ≡ 也能移動視窗。",
+    en: "When tabs fill the title bar, hold ≡ at the top left to move the window.",
+  },
+  "块的前后，点一下接着写": {
+    tw: "塊的前後，點一下接著寫",
+    en: "Write before or after any block",
+  },
+  "鼠标靠近表格、代码块、引用的左右边缘，会出现一条竖线，点一下就能在它前面或后面写。": {
+    tw: "滑鼠靠近表格、程式碼塊、引用的左右邊緣，會出現一條豎線，點一下就能在它前面或後面寫。",
+    en: "Near the edge of a table, code block or quote a vertical line appears; click it to write before or after the block.",
+  },
+  "右键左上角的 ≡，选「置于顶层」，窗口就一直浮在其他窗口上面，对照着资料写很方便；再选一次取消。": {
+    tw: "右鍵左上角的 ≡，選「置於頂層」，視窗就一直浮在其他視窗上面，對照著資料寫很方便；再選一次取消。",
+    en: "Right-click ≡ at the top left and choose Always on Top to keep the window above others while you work from your sources; choose it again to stop.",
+  },
+  "单个 EXE，约 12.5 MB，0.2 秒启动；直接在排版好的页面里写，表格、公式、图表都就地编辑。": {
+    tw: "單個 EXE，約 12.5 MB，0.2 秒啟動；直接在排版好的頁面裡寫，表格、公式、圖表都就地編輯。",
+    en: "One EXE of about 12.5 MB that starts in 0.2 seconds. Write right in the rendered page, and edit tables, math and diagrams in place.",
+  },
+  "Shazao-markdown.exe 约 12.5 MB，下载后双击运行，不需要安装向导。": {
+    tw: "Shazao-markdown.exe 約 12.5 MB，下載後按兩下執行，不需要安裝向導。",
+    en: "Shazao-markdown.exe is about 12.5 MB. Download it and double-click; there is no installer.",
+  },
+  "每个版本附 SHA256SUMS；ZIP 约 6.7 MB，含程序、版本说明和第三方声明。": {
+    tw: "每個版本附 SHA256SUMS；ZIP 約 6.7 MB，含程式、版本說明和第三方聲明。",
+    en: "Every release comes with SHA256SUMS; the ZIP is about 6.7 MB and holds the program, release notes and third-party notices.",
+  },
+  "1 GB 文档，": {
+    tw: "1 GB 文件，",
+    en: "Open 1 GB",
+  },
+  "1 秒打开": {
+    tw: "1 秒開啟",
+    en: "in 1 second",
+  },
 };
 
 const LocaleContext = createContext<{ locale: Locale; t: (text: string) => string }>({
@@ -503,7 +635,7 @@ function EditorDemo() {
           {t("同一份文档，三种视图")}
           <Berry />
         </h2>
-        <p>{t("编辑视图里直接改排版后的内容；Ctrl+/ 切到源码，光标处会闪一下；Esc 锁定只读。三种视图共用一套撤销。")}</p>
+        <p>{t("编辑视图里直接改排版后的内容；Ctrl+/ 切到源码，光标处会闪一下；F2 锁定只读。三种视图共用一套撤销，也可以分栏对照着看。")}</p>
       </div>
       <div className="demo-window">
         <div className="demo-toolbar">
@@ -573,20 +705,20 @@ function EditorDemo() {
 }
 
 const facts = [
-  ["约 9 MB", "单个 EXE，UPX 版约 3.7 MB"],
-  ["0.46 秒", "启动到可以操作（中位数）"],
-  ["1 GB → 1.8 秒", "显示正文；4 GB 约 8.8 秒"],
+  ["约 12.5 MB", "单个 EXE；下载包约 6.7 MB"],
+  ["0.19 秒", "冷启动到窗口出现（小文档）"],
+  ["1 GB → 1 秒", "打开并排好版；第 5 个窗口 0.07 秒"],
   ["12 万个标题", "大纲 0.6 秒可用，F8 开合 0.1 秒"],
   ["100 万个公式", "45 MB 文档 0.67 秒打开，滚动每帧 3 毫秒"],
-  ["50 个文件", "一次拖入 0.4～0.9 秒全部打开"],
+  ["100 万行 CSV", "筛选一次约 0.12 秒"],
 ];
 
 const designPoints = [
   ["只处理改动的部分", "改一个字只重新解析附近的块；64 MB 以上的文档分段多线程解析；超过 8 MB 的文件保存时只写改动的那一段；64 MB 以上在后台保存，失败可重试。"],
-  ["文字不会丢", "自动历史快照（默认每 10 分钟、每文档 50 份），可比较、恢复；停顿时写恢复副本；持久撤销在关闭后仍可用；删除图片按引用计数，最后一处引用删掉才进回收站。"],
+  ["文字不会丢", "自动历史快照（默认每 10 分钟、每文档 50 份），可比较、恢复；停顿时写恢复副本；持久撤销在关闭后仍可用；自动保存或自己按 Ctrl+S，随你选；删除图片按引用计数，最后一处引用删掉才进回收站。"],
   ["默认不联网", "只在加载网络图片和检查更新时联网，检查更新默认关闭；下载的新版本按 SHA256SUMS 校验。没有账号，没有统计。"],
-  ["界面自己画", "C++20、Win32、DirectWrite、Direct2D、WIC，不用 Electron，也不需要 WebView2。标题栏、标签、细滚动条、图标都自己绘制，直线落在整像素上，高缩放下不发虚。"],
-  ["每版都整版回归", "62 项核心测试，近 400 步界面自动化回归，三种语言的界面文字逐条校验；公式按 KaTeX 支持表 997 例与 MathJax 2635 个官方测例对照。发布说明如实写出没通过的项和已知问题。"],
+  ["界面自己画", "C++20、Win32、DirectWrite、Direct2D、WIC，不用 Electron，界面也不是网页。标题栏、标签、细滚动条、图标都自己绘制，直线落在整像素上，高缩放下不发虚。只有在文档里播放视频时，才用到 Windows 自带的 WebView2。"],
+  ["每版都整版回归", "125 组核心测试、810 步界面自动化回归，三种语言的界面文字逐条校验；公式按 KaTeX 支持表 997 例与 MathJax 2635 个官方测例对照。发布说明如实写出已知问题。"],
   ["跟着反馈改", "论坛和 GitHub 上的反馈逐条处理：拖入几十个文件变慢、设置窗口乱码、公式显示不对，修好后写进下一版的发布说明，并注明来自哪一楼、哪个 issue。"],
 ];
 
@@ -609,14 +741,14 @@ function FeatureGrid() {
           {t("日常要用的，都在一个窗口里")}
           <Berry />
         </h2>
-        <p>{t("阅读、编辑、图表、导出，不用装插件。")}</p>
+        <p>{t("阅读、编辑、图表、对比、导出，不用装插件。")}</p>
       </div>
       <div className="bento">
         <article className="feature-card feature-wide">
           <div>
             <small>DIAGRAMS & MATH</small>
             <h3>{t("图表和公式，直接显示")}</h3>
-            <p>{t("流程图、时序图、甘特图、思维导图、ER 图等 Mermaid 图表；KaTeX 支持表 997 个示例全部能读，physics、mhchem 化学式也行；图里的文字能选中复制。")}</p>
+            <p>{t("流程图、时序图、甘特图、思维导图、ER 图等 Mermaid 图表；KaTeX 支持表 997 个示例全部能读，physics、mhchem 化学式也行；图里的文字能选中复制，也能直接改。")}</p>
           </div>
           <div className="diagram-visual">
             <pre>{`flowchart LR\n  想法 --> 结构\n  结构 --> 作品\n\n$$\\ce{2H2 + O2 -> 2H2O}$$`}</pre>
@@ -646,7 +778,7 @@ function FeatureGrid() {
           <div>
             <small>LINK PREVIEW</small>
             <h3>{t("链接悬停就能看")}</h3>
-            <p>{t("网页、图片、文件夹、标题，以及文本和 Markdown 文件开头 14 行；front matter 标签和 Wiki 链接把文档连起来。")}</p>
+            <p>{t("网页、图片、文件夹、标题，以及文本和 Markdown 文件开头 14 行；打 [[ 就能链接到另一篇，侧栏能看到谁链接到这篇。")}</p>
           </div>
           <div className="link-visual">
             <span>[[ 西北的植物 ]]</span>
@@ -679,8 +811,36 @@ function FeatureGrid() {
           </div>
           <div className="theme-visual palette-screenshot">
             <img
-              src={`${import.meta.env.BASE_URL}screens/v0620-settings-light.png`}
+              src={`${import.meta.env.BASE_URL}screens/v088/themes-light.webp`}
               alt="Shazao 设置中的浅色配色方案"
+              loading="lazy"
+            />
+          </div>
+        </article>
+        <article className="feature-card appearance">
+          <div>
+            <small>COMPARE & MERGE</small>
+            <h3>{t("对比文件，也对比文件夹")}</h3>
+            <p>{t("两边对齐，改过的字标出来，直接就能改、能复制到另一边；二进制按十六进制比；Git 冲突分三栏合并。")}</p>
+          </div>
+          <div className="theme-visual palette-screenshot">
+            <img
+              src={`${import.meta.env.BASE_URL}screens/v088/compare.webp`}
+              alt={t("对比两个文件")}
+              loading="lazy"
+            />
+          </div>
+        </article>
+        <article className="feature-card appearance">
+          <div>
+            <small>QUICK NOTES</small>
+            <h3>{t("一闪念，随手记下")}</h3>
+            <p>{t("在任何程序里按 Ctrl+Alt+空格 记一句，每天存成一个 Markdown 文件；可以加标签、列待办、搜索。默认关闭。")}</p>
+          </div>
+          <div className="theme-visual palette-screenshot">
+            <img
+              src={`${import.meta.env.BASE_URL}screens/v088/flash.webp`}
+              alt={t("闪念列表")}
               loading="lazy"
             />
           </div>
@@ -689,7 +849,7 @@ function FeatureGrid() {
           <div>
             <small>EXPORT & HISTORY</small>
             <h3>{t("写完带走")}</h3>
-            <p>{t("HTML、单文件 HTML、PDF（带书签，长表格跨页接排）、Word、EPUB，图片内嵌的单个 .md；CSS 模板批量导出。")}</p>
+            <p>{t("HTML、单文件 HTML、PDF（带书签，长表格跨页接排）、Word、EPUB、长图、公众号格式，图片内嵌的单个 .md；CSS 模板批量导出。")}</p>
           </div>
           <div className="format-visual">
             <span>HTML</span>
@@ -715,7 +875,7 @@ function FactStrip() {
           </div>
         ))}
       </div>
-      <p>{t("本机实测数据，来自各版本发布说明。")}</p>
+      <p>{t("本机实测：前三项和 CSV 筛选为 v0.8.7（2026 年 12 月），其余来自较早版本的发布说明。")}</p>
     </section>
   );
 }
@@ -730,7 +890,7 @@ function DesignSection() {
           {t("专门为快和稳做的设计")}
           <Berry />
         </h3>
-        <p className="design-sub">{t("不基于 Electron，不需要 WebView2，不套网页壳。")}</p>
+        <p className="design-sub">{t("不基于 Electron，不套网页壳。")}</p>
         <div className="tech-pills">
           <span>C++20</span>
           <span>Win32</span>
@@ -792,27 +952,31 @@ type ShowcaseScene = (typeof gallery)[number][0];
 
 function showcaseImage(locale: Locale, theme: ShowcaseTheme, scene: ShowcaseScene) {
   const imageLocale = locale === "en" ? "en" : "zh";
-  return `${import.meta.env.BASE_URL}screens/v0624/${imageLocale}/${theme}/${scene}.webp`;
+  return `${import.meta.env.BASE_URL}screens/v088/${imageLocale}/${theme}/${scene}.webp`;
 }
 
 const cares = [
   ["切换视图，光标闪一下", "在编辑与源码之间切换时，光标处短暂高亮，马上找到刚才写到哪里。", "care-caret-flash.gif"],
-  ["按住图标拖动窗口", "标签开满、标题栏没有空白时，按住左上角的程序图标也能移动窗口。", "care-drag-icon.gif"],
-  ["块的上下，都能插入空行", "代码块、表格、引用的上方和下方点一下“+”，就能插入空行继续写。", "care-insert-line.gif"],
+  ["按住菜单按钮拖动窗口", "标签开满、标题栏没有空白时，按住左上角的 ≡ 也能移动窗口。", "care-drag-icon.gif"],
+  ["块的前后，点一下接着写", "鼠标靠近表格、代码块、引用的左右边缘，会出现一条竖线，点一下就能在它前面或后面写。", "care-insert-line.gif"],
   ["表格列宽，拖一下就好", "按住列之间的边线左右拖动，直接调整列宽；双击边线，按内容自动适配。", "care-column-drag.gif"],
   ["大纲自动跟随展开", "滚动或移动光标时，大纲自动展开到当前标题并高亮。", "care-outline-follow.gif"],
-  ["一键置于顶层", "单击左上角的程序图标，选「置于顶层」，窗口就一直浮在其他窗口上面，对照着资料写很方便；再点一次取消。", "care-pin-top.gif"],
+  ["一键置于顶层", "右键左上角的 ≡，选「置于顶层」，窗口就一直浮在其他窗口上面，对照着资料写很方便；再选一次取消。", "care-pin-top.gif"],
   ["双击图表，放大细看", "双击 Mermaid 图表或图片进入查看：滚轮缩放、拖动查看，双击在适应窗口与 100% 之间切换，Esc 返回。", "care-diagram-zoom.gif"],
   ["在大纲里拖动整节", "把大纲里的标题拖到别处，这一节连同子标题和正文一起搬过去，标题级别不变。", "care-outline-move.gif"],
   ["双击选词，三击选段", "中文按词选中，接着输入就替换它；三击选中整段，列表项、引用、标题同样。", "care-word-select.gif"],
 ];
 
 const details = [
-  ["v0620-table.png", "段落抓手与表格工具条", "BLOCKS"],
-  ["v0620-tabs.png", "Chrome 式标签，一起变窄", "TABS"],
-  ["v0620-source.png", "源码视图，随时切换", "SOURCE"],
-  ["v0620-menu-insert.png", "插入 ▸ 图表：8 个 Mermaid 模板", "INSERT"],
-  ["v0620-settings-dark.png", "设置：配色方案即点即预览", "SETTINGS"],
+  ["v088/split.webp", "分栏：左边排版，右边源码", "SPLIT"],
+  ["v088/table.webp", "表格：行列小方块，点一下就能改", "TABLES"],
+  ["v088/csv.webp", "CSV：按列对齐、排序、筛选", "CSV"],
+  ["v088/compare-folders.webp", "对比两个文件夹", "COMPARE"],
+  ["v088/merge.webp", "三方合并，处理 Git 冲突", "MERGE"],
+  ["v088/palette.webp", "命令面板：几个字找到命令", "COMMANDS"],
+  ["v088/menu-insert.webp", "插入 ▸ 图表：8 个 Mermaid 模板", "INSERT"],
+  ["v088/themes-dark.webp", "设置：配色方案即点即预览", "SETTINGS"],
+  ["v088/home.webp", "起始页：最近的文件和文件夹", "START"],
 ];
 
 function Gallery() {
@@ -1110,17 +1274,17 @@ export function HomePage() {
         <div className="hero-copy">
           <div className="eyebrow">NATIVE MARKDOWN EDITOR · WINDOWS</div>
           <h1>
-            {t("打开就读，")}
+            {t("1 GB 文档，")}
             <br />
             <em>
-              {t("落笔就写")}
+              {t("1 秒打开")}
               <Berry />
             </em>
           </h1>
           <p>
             {t("Windows 原生 Markdown 阅读与编辑器。")}
             <br />
-            <span>{t("一个约 9 MB 的 EXE，0.46 秒启动；直接在排版好的页面里编辑，1 GB 的文件约 2 秒显示正文。")}</span>
+            <span>{t("单个 EXE，约 12.5 MB，0.2 秒启动；直接在排版好的页面里写，表格、公式、图表都就地编辑。")}</span>
           </p>
           <div className="hero-buttons">
             <Link className="button" to="/download">
@@ -1266,7 +1430,7 @@ export function DownloadPage() {
           <article>
             <b>01</b>
             <h3>{t("单文件")}</h3>
-            <p>{t("Shazao-markdown.exe 约 9.5 MB，下载后双击运行，不需要安装向导。")}</p>
+            <p>{t("Shazao-markdown.exe 约 12.5 MB，下载后双击运行，不需要安装向导。")}</p>
           </article>
           <article>
             <b>02</b>
@@ -1281,7 +1445,7 @@ export function DownloadPage() {
           <article>
             <b>04</b>
             <h3>SHA256</h3>
-            <p>{t("每个版本附 SHA256SUMS；ZIP 约 8 MB，含版本说明、第三方声明和约 3.7 MB 的 UPX 压缩版。")}</p>
+            <p>{t("每个版本附 SHA256SUMS；ZIP 约 6.7 MB，含程序、版本说明和第三方声明。")}</p>
           </article>
         </div>
         <div className="download-foot">
