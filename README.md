@@ -219,5 +219,6 @@ Shazao 是一个 **Windows 原生 Markdown 阅读与编辑器**，使用 C++20�
 
 - Claude，帮我完成了大量工作
 - ChatGPT，帮我设计了雏形，一切想法的起源
+- Gemini，界面重新设计
 - github-actions[bot]
 
