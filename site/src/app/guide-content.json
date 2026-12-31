@@ -29,7 +29,7 @@
       },
       {
        "zh": "便携版直接运行 Shazao-markdown.exe，约 12.5 MB，只有这一个文件。",
-       "tw": "免安裝版直接執行 Shazao-markdown.exe，約 12.5 MB，只有這一個檔案。",
+       "tw": "可攜版直接執行 Shazao-markdown.exe，約 12.5 MB，只有這一個檔案。",
        "en": "For the portable edition, run Shazao-markdown.exe — about 12.5 MB, and that is the only file."
       },
       {
@@ -87,7 +87,7 @@
        },
        {
         "zh": "˅ 列出并搜索全部标签（Ctrl+Shift+A）；+ 新建标签（Ctrl+N），右键 + 可以新建纯文本、CSV 等；Ctrl+Shift+T 恢复刚关闭的标签。",
-        "tw": "˅ 列出並搜尋全部標籤（Ctrl+Shift+A）；+ 新建標籤（Ctrl+N），右鍵 + 可以新建純文字、CSV 等；Ctrl+Shift+T 恢復剛關閉的標籤。",
+        "tw": "˅ 列出並搜尋全部分頁（Ctrl+Shift+A）；+ 新建分頁（Ctrl+N），右鍵 + 可以新建純文字、CSV 等；Ctrl+Shift+T 恢復剛關閉的分頁。",
         "en": "˅ lists and searches all tabs (Ctrl+Shift+A); + opens a new tab (Ctrl+N), and right-clicking + creates plain text, CSV and more; Ctrl+Shift+T reopens the tab you just closed."
        }
       ],
@@ -159,7 +159,7 @@
     {
      "p": {
       "zh": "记不住命令在哪里？按 Ctrl+Shift+P 打开命令面板，输入几个字，回车执行。",
-      "tw": "記不住命令在哪裡？按 Ctrl+Shift+P 開啟命令面板，輸入幾個字，回車執行。",
+      "tw": "記不住命令在哪裡？按 Ctrl+Shift+P 開啟命令面板，輸入幾個字，Enter 執行。",
       "en": "Can’t remember where a command is? Press Ctrl+Shift+P, type a few letters and press Enter."
      }
     },
@@ -210,7 +210,7 @@
        },
        {
         "zh": "带行号和语法高亮的 Markdown 原文，适合精确控制；支持列选择和多光标。",
-        "tw": "帶行號和語法醒目提示的 Markdown 原文，適合精確控制；支援列選擇和多游標。",
+        "tw": "帶行號和語法醒目提示的 Markdown 原文，適合精確控制；支援欄選取和多游標。",
         "en": "The Markdown itself, with line numbers and highlighting, for exact control; column selection and multiple carets included."
        }
       ],
@@ -246,7 +246,7 @@
     {
      "p": {
       "zh": "想同时看两边，就用分栏：每栏一组标签，两栏联动滚动，也可以左边排版、右边源码。按 F6 在两栏之间切换；把标签拖进正文，落在哪边就在哪边分栏。",
-      "tw": "想同時看兩邊，就用分欄：每欄一組標籤，兩欄聯動捲動，也可以左邊排版、右邊原始碼。按 F6 在兩欄之間切換；把標籤拖進正文，落在哪邊就在哪邊分欄。",
+      "tw": "想同時看兩邊，就用分欄：每欄一組分頁，兩欄聯動捲動，也可以左邊排版、右邊原始碼。按 F6 在兩欄之間切換；把分頁拖進正文，落在哪邊就在哪邊分欄。",
       "en": "To see both at once, split the window: each pane has its own tabs and they scroll together — the rendered page on the left and its source on the right, for example. F6 moves between panes; drop a tab onto the page to split on that side."
      }
     },
@@ -399,7 +399,7 @@
      "list": [
       {
        "zh": "点进表格，行、列边上出现小方块：点它选中整行或整列，拖它移动，右键有插入、删除、对齐、排序等菜单。表格右上角的 ⋮ 里有适合页面、横向滚动等。",
-       "tw": "點進表格，行、列邊上出現小方塊：點它選取整行或整列，拖它移動，右鍵有插入、刪除、對齊、排序等選單。表格右上角的 ⋮ 裡有適合頁面、橫向捲動等。",
+       "tw": "點進表格，列、欄邊上出現小方塊：點它選取整列或整欄，拖它移動，右鍵有插入、刪除、對齊、排序等選單。表格右上角的 ⋮ 裡有適合頁面、橫向捲動等。",
        "en": "Click into a table and small grips appear beside its rows and columns: click one to select, drag it to move, right-click for insert, delete, align and sort. The ⋮ at the top right has fit-to-page, horizontal scrolling and more."
       },
       {
@@ -414,17 +414,17 @@
       },
       {
        "zh": "Shift+Space 选整行，Ctrl+Space 选整列，Ctrl+Shift+Space 选整个表格；Alt+Shift+M 合并、Alt+Shift+U 拆分单元格。",
-       "tw": "Shift+Space 選整行，Ctrl+Space 選整列，Ctrl+Shift+Space 選整個表格；Alt+Shift+M 合併、Alt+Shift+U 拆分儲存格。",
+       "tw": "Shift+Space 選整列，Ctrl+Space 選整欄，Ctrl+Shift+Space 選整個表格；Alt+Shift+M 合併、Alt+Shift+U 拆分儲存格。",
        "en": "Shift+Space selects a row, Ctrl+Space a column, Ctrl+Shift+Space the whole table; Alt+Shift+M merges and Alt+Shift+U splits cells."
       },
       {
        "zh": "拖动列之间的边线调整列宽，双击边线按内容自动适配。超出页面的宽表格可以横向滚动，Shift+滚轮横移。",
-       "tw": "拖動列之間的邊線調整列寬，按兩下邊線按內容自動適配。超出頁面的寬表格可以橫向捲動，Shift+滾輪橫移。",
+       "tw": "拖動欄之間的邊線調整欄寬，按兩下邊線按內容自動適配。超出頁面的寬表格可以橫向捲動，Shift+滾輪橫移。",
        "en": "Drag the border between columns to resize them; double-click it to fit the content. Tables wider than the page can scroll sideways with Shift+wheel."
       },
       {
        "zh": "从 Excel 粘贴的单元格超出表格时自动补足行列；表格字号、默认对齐可单独设置，导出与复制都跟随。",
-       "tw": "從 Excel 貼上的儲存格超出表格時自動補足行列；表格字級、預設對齊可單獨設定，匯出與複製都跟隨。",
+       "tw": "從 Excel 貼上的儲存格超出表格時自動補足列欄；表格字級、預設對齊可單獨設定，匯出與複製都跟隨。",
        "en": "Pasting more cells than fit extends the table automatically. Table font size and default alignment are configurable and carry into export and copy."
       },
       {
@@ -438,14 +438,14 @@
      "shot": "v088/table.webp",
      "caption": {
       "zh": "点进表格：行、列小方块与右上角的 ⋮",
-      "tw": "點進表格：行、列小方塊與右上角的 ⋮",
+      "tw": "點進表格：列、欄小方塊與右上角的 ⋮",
       "en": "Inside a table: row and column grips, and ⋮ at the top right"
      }
     },
     {
      "p": {
       "zh": "CSV / TSV 文件打开就是对齐的列：标题行冻结在上面，可以按列排序、筛选、去重，插入、删除、移动列，也能复制成 Markdown 表格。",
-      "tw": "CSV / TSV 檔案開啟就是對齊的列：標題行凍結在上面，可以按列排序、篩選、去重，插入、刪除、移動列，也能複製成 Markdown 表格。",
+      "tw": "CSV / TSV 檔案開啟就是對齊的欄：標題列凍結在上面，可以按欄排序、篩選、去重，插入、刪除、移動欄，也能複製成 Markdown 表格。",
       "en": "CSV / TSV files open in aligned columns with the header frozen on top. Sort, filter and remove duplicates by column; insert, delete and move columns; or copy them as a Markdown table."
      }
     },
@@ -453,7 +453,7 @@
      "shot": "v088/csv.webp",
      "caption": {
       "zh": "CSV：按列对齐",
-      "tw": "CSV：按列對齊",
+      "tw": "CSV：按欄對齊",
       "en": "CSV: aligned columns"
      }
     }
@@ -471,7 +471,7 @@
      "list": [
       {
        "zh": "代码块：语法高亮、语言、自动换行、复制和 ⋮ 都在鼠标移上去时出现的标题行里；可显示行号，设 Tab 宽度。Alt+拖动或 Alt+Shift+方向键做列选择。",
-       "tw": "程式碼塊：語法醒目提示、語言、自動換行、複製和 ⋮ 都在滑鼠移上去時出現的標題行裡；可顯示行號，設 Tab 寬度。Alt+拖動或 Alt+Shift+方向鍵做列選擇。",
+       "tw": "程式碼塊：語法醒目提示、語言、自動換行、複製和 ⋮ 都在滑鼠移上去時出現的標題行裡；可顯示行號，設 Tab 寬度。Alt+拖動或 Alt+Shift+方向鍵做欄選取。",
        "en": "Code blocks: highlighting, with language, wrapping, copy and ⋮ in a title row that appears under the pointer; optional line numbers and tab width. Alt+drag or Alt+Shift+arrows for column selection."
       },
       {
@@ -506,7 +506,7 @@
       },
       {
        "zh": "代码和文本文件（.py、.c、.json、.log、.txt……）直接打开：高亮、折叠、函数大纲、书签、列标尺；Alt+Shift+F 格式化 JSON / XML；日志会跟着新内容滚动，按级别着色。",
-       "tw": "程式碼和文字檔案（.py、.c、.json、.log、.txt……）直接開啟：醒目提示、摺疊、函數大綱、書籤、列標尺；Alt+Shift+F 格式化 JSON / XML；日誌會跟著新內容捲動，按級別著色。",
+       "tw": "程式碼和文字檔案（.py、.c、.json、.log、.txt……）直接開啟：醒目提示、摺疊、函數大綱、書籤、欄標尺；Alt+Shift+F 格式化 JSON / XML；日誌會跟著新內容捲動，按級別著色。",
        "en": "Code and text files (.py, .c, .json, .log, .txt…) open directly, with highlighting, folding, a function outline, bookmarks and column rulers. Alt+Shift+F formats JSON / XML; logs follow new lines and color their levels."
       }
      ]
@@ -531,7 +531,7 @@
      "shot": "v088/code.webp",
      "caption": {
       "zh": "多列表格与 Python 语法高亮",
-      "tw": "多清單格與 Python 語法醒目提示",
+      "tw": "多欄表格與 Python 語法醒目提示",
       "en": "A multi-column table with Python highlighting"
      }
     }
@@ -574,7 +574,7 @@
       },
       {
        "zh": "网络图片可关闭加载，或启用磁盘缓存。",
-       "tw": "網路圖片可關閉載入，或啟用磁盤快取。",
+       "tw": "網路圖片可關閉載入，或啟用磁碟快取。",
        "en": "Web images can be turned off, or cached on disk."
       }
      ]
@@ -594,7 +594,7 @@
    "id": "files",
    "title": {
     "zh": "文件、标签与窗口",
-    "tw": "檔案、標籤與視窗",
+    "tw": "檔案、分頁與視窗",
     "en": "Files, tabs & windows"
    },
    "blocks": [
@@ -617,22 +617,22 @@
       },
       {
        "zh": "标签放不下时一起变窄，再放不下时出现箭头；标签可搜索、固定、拖动排序；Ctrl+Tab / Ctrl+Shift+Tab 切换。同名文件的标签带上文件夹名。",
-       "tw": "標籤放不下時一起變窄，再放不下時出現箭頭；標籤可搜尋、固定、拖動排序；Ctrl+Tab / Ctrl+Shift+Tab 切換。同名檔案的標籤帶上資料夾名。",
+       "tw": "分頁放不下時一起變窄，再放不下時出現箭頭；分頁可搜尋、固定、拖動排序；Ctrl+Tab / Ctrl+Shift+Tab 切換。同名檔案的分頁帶上資料夾名。",
        "en": "Tabs shrink together, then show arrows. Search, pin and reorder them; Ctrl+Tab / Ctrl+Shift+Tab to switch. Files with the same name show their folder."
       },
       {
        "zh": "把标签拖出标签栏开新窗口；拖到另一个 Shazao 窗口即合并，未保存的输入、撤销步骤、光标一起带走。",
-       "tw": "把標籤拖出分頁列開新視窗；拖到另一個 Shazao 視窗即合併，未儲存的輸入、復原步驟、游標一起帶走。",
+       "tw": "把分頁拖出分頁列開新視窗；拖到另一個 Shazao 視窗即合併，未儲存的輸入、復原步驟、游標一起帶走。",
        "en": "Drag a tab out for a new window, or onto another Shazao window to merge — unsaved typing, undo steps and the caret come along."
       },
       {
        "zh": "0.8.8 在 HTML 文件或它的标签上右键，可以「在浏览器中打开」。",
-       "tw": "0.8.8 在 HTML 檔案或它的標籤上右鍵，可以「在瀏覽器中開啟」。",
+       "tw": "0.8.8 在 HTML 檔案或它的分頁上右鍵，可以「在瀏覽器中開啟」。",
        "en": "0.8.8 Right-click an HTML file or its tab to open it in the browser."
       },
       {
        "zh": "可选：Ctrl+N 新建标签页或新窗口、关闭最后一个标签时关闭窗口、只运行一个 Shazao、启动时恢复上次的标签页、关闭窗口时隐藏到托盘。显示 / 隐藏 Shazao 的全局快捷键在 设置 ▸ 快捷键 设置。",
-       "tw": "可選：Ctrl+N 新建分頁或新視窗、關閉最後一個標籤時關閉視窗、只執行一個 Shazao、啟動時恢復上次的分頁、關閉視窗時隱藏到系統匣。顯示 / 隱藏 Shazao 的全域快速鍵在 設定 ▸ 快速鍵 設定。",
+       "tw": "可選：Ctrl+N 新建分頁或新視窗、關閉最後一個分頁時關閉視窗、只執行一個 Shazao、啟動時恢復上次的分頁、關閉視窗時隱藏到系統匣。顯示 / 隱藏 Shazao 的全域快速鍵在 設定 ▸ 快速鍵 設定。",
        "en": "Options: Ctrl+N opens a tab or a window, closing the last tab closes the window, run a single instance, restore the last tabs on start, hide to the tray when closing. Set the global show / hide key in Settings › Shortcuts."
       },
       {
@@ -646,7 +646,7 @@
      "shot": "v088/tabs.webp",
      "caption": {
       "zh": "标签一起变窄；README 中的链接悬停即可预览",
-      "tw": "標籤一起變窄；README 中的連結懸停即可預覽",
+      "tw": "分頁一起變窄；README 中的連結懸停即可預覽",
       "en": "Tabs shrinking together; hover links in the README to preview"
      }
     },
@@ -821,7 +821,7 @@
     {
      "p": {
       "zh": "按 Alt+D 打开对比窗口，拖进两个文件或两个文件夹就开始比；也可以在标签、侧栏、起始页的文件上右键选。",
-      "tw": "按 Alt+D 開啟對比視窗，拖進兩個檔案或兩個資料夾就開始比；也可以在標籤、側欄、起始頁的檔案上右鍵選。",
+      "tw": "按 Alt+D 開啟對比視窗，拖進兩個檔案或兩個資料夾就開始比；也可以在分頁、側欄、起始頁的檔案上右鍵選。",
       "en": "Press Alt+D for the compare window and drop in two files or two folders, or right-click files on tabs, in the sidebar or on the start page."
      }
     },
@@ -834,7 +834,7 @@
       },
       {
        "zh": "还能和剪贴板、磁盘上的内容、历史版本比；二进制文件按十六进制比。",
-       "tw": "還能和剪貼簿、磁盤上的內容、歷史版本比；二進位檔案按十六進位比。",
+       "tw": "還能和剪貼簿、磁碟上的內容、歷史版本比；二進位檔案按十六進位比。",
        "en": "You can also compare with the clipboard, the copy on disk or a saved version; binary files are compared in hex."
       },
       {
@@ -983,7 +983,7 @@
       },
       {
        "zh": "便携模式：在 EXE 旁边新建 Shazao-data 文件夹，所有数据都保存在里面，适合放进 U 盘。",
-       "tw": "可攜模式：在 EXE 旁邊新建 Shazao-data 資料夾，所有資料都儲存在裡面，適合放進 U 盤。",
+       "tw": "可攜模式：在 EXE 旁邊新建 Shazao-data 資料夾，所有資料都儲存在裡面，適合放進隨身碟。",
        "en": "Portable mode: create a Shazao-data folder next to the EXE and everything is stored there — ready for a USB stick."
       },
       {
@@ -998,7 +998,7 @@
       },
       {
        "zh": "保存方式二选一：自动保存（默认），或者手动保存——改动先存在工作副本里，按 Ctrl+S 才写回原文件，没保存时标签上有圆点。",
-       "tw": "儲存方式二選一：自動儲存（預設），或者手動儲存——改動先存在工作副本裡，按 Ctrl+S 才寫回原檔案，沒儲存時標籤上有圓點。",
+       "tw": "儲存方式二選一：自動儲存（預設），或者手動儲存——改動先存在工作副本裡，按 Ctrl+S 才寫回原檔案，沒儲存時分頁上有圓點。",
        "en": "Two ways to save: automatically (the default), or manually — changes stay in a working copy until you press Ctrl+S, with a dot on the tab meanwhile."
       }
      ]
@@ -1045,7 +1045,7 @@
         },
         {
          "zh": "标签开满、标题栏没有空白时，按住 ≡ 就能拖动窗口。",
-         "tw": "標籤開滿、標題列沒有空白時，按住 ≡ 就能拖動視窗。",
+         "tw": "分頁開滿、標題列沒有空白時，按住 ≡ 就能拖動視窗。",
          "en": "When tabs fill the title bar, hold ≡ to drag the window."
         },
         {
@@ -1163,7 +1163,7 @@
        [
         {
          "zh": "拖动列之间的边线调整列宽；双击边线，按内容自动适配；表格右边缘也能拖。",
-         "tw": "拖動列之間的邊線調整列寬；按兩下邊線，按內容自動適配；表格右邊緣也能拖。",
+         "tw": "拖動欄之間的邊線調整欄寬；按兩下邊線，按內容自動適配；表格右邊緣也能拖。",
          "en": "Drag a column border to resize; double-click it to fit the content; the table’s right edge can be dragged too."
         },
         {
@@ -1750,7 +1750,7 @@
          "Shift+Space",
          {
           "zh": "表格：选择整行",
-          "tw": "表格：選擇整行",
+          "tw": "表格：選擇整列",
           "en": "Table: select row"
          }
         ],
@@ -1758,7 +1758,7 @@
          "Ctrl+Space",
          {
           "zh": "表格：选择整列",
-          "tw": "表格：選擇整列",
+          "tw": "表格：選擇整欄",
           "en": "Table: select column"
          }
         ],
@@ -1790,7 +1790,7 @@
          "Ctrl+Enter",
          {
           "zh": "表格：下方插入行（Ctrl+Shift+Enter 上方）",
-          "tw": "表格：下方插入行（Ctrl+Shift+Enter 上方）",
+          "tw": "表格：下方插入列（Ctrl+Shift+Enter 上方）",
           "en": "Table: row below (Ctrl+Shift+Enter above)"
          }
         ],
