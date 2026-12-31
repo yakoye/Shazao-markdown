@@ -95,37 +95,65 @@ Shazao 是一个 **Windows 原生 Markdown 阅读与编辑器**，使用 C++20�
 
 ### 软件截图
 
-以下为 `v0.8.8` 的实际界面，使用同一套[演示文档](demo/README.md)拍摄。
+以下为 `v0.8.8` 的实际界面，用[演示文档](demo/README.md)等示例文件拍摄。
 
-**打开就读，落笔就写 · Shazao 浅色**
+**直接在排版好的页面里写**
 
-多标签、大纲、提示块、任务清单与表格，在一页里自然展开。
+图片、提示块、流程图、表格都在正文里，点到哪里就改哪里。左侧是大纲和文件，上面是标签页。
 
-![Shazao 浅色主题：你好，沙枣，展示多标签、大纲与阅读排版](doc/images/readme/shazao-light.png)
+![Shazao 浅色：沙丘观察手记，正文里有插图、提示块和流程图](doc/images/readme/v088/light.png)
 
-**把想法画出来 · Shazao 深色**
+**图表和公式，写完就显示**
 
-用 Mermaid 讲清流程，用数学公式写下规律。
-
-![Shazao 深色主题：Mermaid 流程图与数学公式](doc/images/readme/shazao-dark.png)
-
-**给想法一张表，给实现一段代码 · Tokyo Night**
-
-项目计划与语法高亮留在同一页，点进表格就能继续编辑；深蓝配色让层次更加鲜明。
-
-![Tokyo Night 配色：项目表格与 Python 语法高亮](doc/images/readme/shazao-tokyo-night.png)
-
-**为喜欢的文字，选一种颜色 · Solarized Light**
-
-温暖纸色、舒展行距与安静留白，留给愿意慢慢读完的一页。
-
-![Solarized Light 配色：中文文章、引用与阅读留白](doc/images/readme/shazao-solarized-light.png)
-
-**还有更多配色，可以慢慢挑。**
-
-| 浅色配色 | 深色配色 |
+| Mermaid 流程图与表格 · Shazao 深色 | 公式与矩阵 |
 | :---: | :---: |
-| ![浅色配色画廊：Shazao、One Light、Tokyo Night Day、Solarized Light、GitHub Light、Catppuccin Latte](doc/images/readme/shazao-theme-gallery-light.png) | ![深色配色画廊：Shazao、Dracula、One Dark、Tokyo Night、Tokyo Night Storm、Nord](doc/images/readme/shazao-theme-gallery-dark.png) |
+| ![Shazao 深色：Mermaid 流程图、表格与提示块](doc/images/readme/v088/dark.png) | ![Shazao 深色：求和、矩阵与积分公式](doc/images/readme/v088/math.png) |
+
+**分栏：左边排版，右边源码**
+
+两栏一起滚动，在哪边改都行；也可以左右各放一份不同的文档。
+
+![左右分栏：左边是排版后的页面，右边是 Markdown 源码](doc/images/readme/v088/split.png)
+
+**表格直接改，CSV 对齐看**
+
+点进表格，行、列边上就有小方块，用来选中、拖动和打开菜单。CSV 按列对齐，可以排序、筛选、去重。
+
+| 表格 | CSV |
+| :---: | :---: |
+| ![点进表格后，行、列边上出现小方块](doc/images/readme/v088/table.png) | ![CSV 文件按列对齐显示](doc/images/readme/v088/csv.png) |
+
+**对比两个文件**
+
+改过的字会标出来，可以直接打字修改，也可以按箭头把这一处复制到另一边。
+
+![左右并排对比两个文件，标出改过的字](doc/images/readme/v088/compare.png)
+
+| 对比文件夹 | 三方合并，处理 Git 冲突 |
+| :---: | :---: |
+| ![对比两个文件夹，列出相同、不同和只在一边的文件](doc/images/readme/v088/compare-folders.png) | ![三方合并：左边、合并结果、右边](doc/images/readme/v088/merge.png) |
+
+**看代码，读长文，配色随你换**
+
+| 代码高亮 · Tokyo Night | 中文长文 · Solarized Light |
+| :---: | :---: |
+| ![Tokyo Night 配色：Python 代码与输出结果](doc/images/readme/v088/tokyo-night.png) | ![Solarized Light 配色：中文文章、引用与阅读留白](doc/images/readme/v088/solarized-light.png) |
+
+**随手记，马上找**
+
+任何程序里按 Ctrl+Alt+空格 记一条闪念；按 Ctrl+Shift+P 搜到任何一个命令；起始页列出最近的文件和文件夹。
+
+| 闪念 | 命令面板 |
+| :---: | :---: |
+| ![闪念列表：标签、待办与每天的记录](doc/images/readme/v088/flash.png) | ![命令面板：输入“对比”找到相关命令](doc/images/readme/v088/palette.png) |
+
+![起始页：新建、打开，以及最近的文件和文件夹](doc/images/readme/v088/home.png)
+
+**17 套配色，点一下就能预览**
+
+| 浅色 | 深色 |
+| :---: | :---: |
+| ![浅色配色画廊：Shazao、One Light、Tokyo Night Day、Solarized Light、GitHub Light、Catppuccin Latte](doc/images/readme/v088/theme-gallery-light.png) | ![深色配色画廊：Shazao、Dracula、One Dark、Tokyo Night、Tokyo Night Storm、Nord](doc/images/readme/v088/theme-gallery-dark.png) |
 
 ## 你好，沙枣
 

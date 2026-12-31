@@ -95,37 +95,65 @@ I care about **opening speed, scrolling, input responsiveness, and large-documen
 
 ### Screenshots
 
-These are actual screenshots of `v0.8.8`, using the same set of [demo documents](demo/README.md).
+These are actual screenshots of `v0.8.8`, taken with the [demo documents](demo/README.md) and other sample files. The interface is shown in Chinese; English and Traditional Chinese are built in.
 
-**Open, read, write · Shazao Light**
+**Write right in the rendered page**
 
-Tabs, an outline, callouts, task lists, and a table, brought together on one page.
+Images, callouts, flowcharts, and tables sit in the text; click anywhere and edit. The outline and files are on the left, with tabs on top.
 
-![Shazao Light: Hello, Shazao, with tabs, outline, and formatted content](doc/images/readme/shazao-light.png)
+![Shazao Light: field notes with an illustration, a callout, and a flowchart](doc/images/readme/v088/light.png)
 
-**Give your ideas a shape · Shazao Dark**
+**Diagrams and math appear as you write**
 
-Explain a process with Mermaid and express a relationship with math.
-
-![Shazao Dark: a Mermaid flowchart and mathematical expressions](doc/images/readme/shazao-dark.png)
-
-**A table for the plan, code for the details · Tokyo Night**
-
-Project planning and syntax highlighting on one page. Click into the table to continue editing, with a deep blue palette keeping the details distinct.
-
-![Tokyo Night: a project table and Python syntax highlighting](doc/images/readme/shazao-tokyo-night.png)
-
-**Choose a color for the words you love · Solarized Light**
-
-Warm paper tones, comfortable spacing, and room to read at your own pace.
-
-![Solarized Light: Chinese prose, a quotation, and generous reading space](doc/images/readme/shazao-solarized-light.png)
-
-**More colors to make it your own.**
-
-| Light palettes | Dark palettes |
+| Mermaid flowchart and table · Shazao Dark | Formulas and matrices |
 | :---: | :---: |
-| ![Light palette gallery: Shazao, One Light, Tokyo Night Day, Solarized Light, GitHub Light, Catppuccin Latte](doc/images/readme/shazao-theme-gallery-light.png) | ![Dark palette gallery: Shazao, Dracula, One Dark, Tokyo Night, Tokyo Night Storm, Nord](doc/images/readme/shazao-theme-gallery-dark.png) |
+| ![Shazao Dark: a Mermaid flowchart, a table, and a callout](doc/images/readme/v088/dark.png) | ![Shazao Dark: sums, a matrix, and an integral](doc/images/readme/v088/math.png) |
+
+**Split view: the page on the left, its source on the right**
+
+Both panes scroll together and either can be edited. You can also put two different documents side by side.
+
+![Side-by-side split: the rendered page and its Markdown source](doc/images/readme/v088/split.png)
+
+**Edit tables in place, read CSV in columns**
+
+Click into a table and small grips appear beside its rows and columns for selecting, dragging, and menus. CSV files open in aligned columns that you can sort, filter, and clear of duplicates.
+
+| Table | CSV |
+| :---: | :---: |
+| ![Grips beside the rows and columns of a table](doc/images/readme/v088/table.png) | ![A CSV file shown in aligned columns](doc/images/readme/v088/csv.png) |
+
+**Compare two files**
+
+Changed words are marked. Type to edit either side, or use the arrows to copy a change across.
+
+![Two files compared side by side with changed words marked](doc/images/readme/v088/compare.png)
+
+| Compare folders | Three-way merge for Git conflicts |
+| :---: | :---: |
+| ![Two folders compared: same, different, and one-sided files](doc/images/readme/v088/compare-folders.png) | ![Three-way merge: left, result, and right](doc/images/readme/v088/merge.png) |
+
+**Read code or long texts in the colors you like**
+
+| Code highlighting · Tokyo Night | A long read · Solarized Light |
+| :---: | :---: |
+| ![Tokyo Night: Python code and its output](doc/images/readme/v088/tokyo-night.png) | ![Solarized Light: Chinese prose, a quotation, and generous reading space](doc/images/readme/v088/solarized-light.png) |
+
+**Jot it down, find it fast**
+
+Press Ctrl+Alt+Space in any program to save a quick note, or Ctrl+Shift+P to find any command. The start page lists your recent files and folders.
+
+| Quick notes | Command palette |
+| :---: | :---: |
+| ![The list of quick notes with tags, to-dos, and daily records](doc/images/readme/v088/flash.png) | ![The command palette searching for “compare”](doc/images/readme/v088/palette.png) |
+
+![The start page: new, open, and recent files and folders](doc/images/readme/v088/home.png)
+
+**17 color schemes, previewed with one click**
+
+| Light | Dark |
+| :---: | :---: |
+| ![Light palette gallery: Shazao, One Light, Tokyo Night Day, Solarized Light, GitHub Light, Catppuccin Latte](doc/images/readme/v088/theme-gallery-light.png) | ![Dark palette gallery: Shazao, Dracula, One Dark, Tokyo Night, Tokyo Night Storm, Nord](doc/images/readme/v088/theme-gallery-dark.png) |
 
 ## Hello, Shazao
 
@@ -206,7 +234,20 @@ Every contribution, suggestion, and kind word helps keep Shazao moving forward.
 
 | Supporter | Message |
 | :--- | :--- |
+| \*驿 | 加油 |
+| c\*x | 感谢作者 |
+| \*武 | 加油 |
+| \*春 | 西北人，md 用户 |
 | \*喂 | 好久没见纯cpp的md阅读器了，完成度很高 |
 | \*员 | 沙枣用户，加油 |
 
 Names retain the masking shown in the payment records. Messages are preserved in their original Chinese; amounts are omitted.
+
+Thanks to kat*明 for designing the logo, and to everyone on the Appinn forum for their comments and suggestions.
+
+## Special thanks
+
+- Claude, for a great deal of the work
+- ChatGPT, for the first prototype, where all the ideas began
+- Gemini, for the interface redesign
+- github-actions[bot]
