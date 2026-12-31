@@ -9,9 +9,9 @@ body:
       description: 请在「帮助 → 关于 Shazao」中查看并选择当前使用的版本号。
       options:
         # BEGIN RELEASE OPTIONS
+        - v0.8.7
         - v0.8.6
         - v0.8.5
-        - v0.8.4
         # END RELEASE OPTIONS
     validations:
       required: true
